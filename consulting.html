@@ -593,8 +593,8 @@ document.querySelectorAll('.door-toggle').forEach(function(btn){
 });
 
 // ---- email opt-in forms ----
-// TODO: replace FORM_ENDPOINT (and each <form action> above) with your email tool's endpoint.
-// While empty, the form validates and shows the success state without sending.
+// TODO: replace FORM_ENDPOINT (and each <form action> above) with the Beehiiv embed endpoint once the publication is configured.
+// While empty, submissions fall back to a prefilled email handoff so no lead is silently lost.
 (function(){
   var FORM_ENDPOINT='';
   document.querySelectorAll('.pb-form').forEach(function(f){
@@ -608,7 +608,11 @@ document.querySelectorAll('.door-toggle').forEach(function(btn){
       if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){em.focus();em.style.borderColor='#e0564f';return;}
       if(FORM_ENDPOINT){
         fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({email:v,source:'consulting-playbook'})}).then(done).catch(done);
-      } else { done(); }
+      } else {
+        if(ok)ok.textContent='One more step: your email app just opened with a pre-written note. Hit send and the playbook is on its way.';
+        window.location.href='mailto:brandon@brandonpoplstein.com?subject='+encodeURIComponent('Send me the AI-Native OS Playbook')+'&body='+encodeURIComponent('Please send the playbook to: '+v);
+        done();
+      }
     });
     em.addEventListener('input',function(){em.style.borderColor='';});
   });
