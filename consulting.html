@@ -3,10 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>AI Consulting — Brandon Poplstein | Three ways to go AI-native</title>
-<meta name="description" content="Learn the system, get the blueprint, or have it built with you. Three co-equal ways to go AI-native with Brandon Poplstein, the operator who runs his own companies on the system he installs." />
+<title>AI Operating Rhythm Advisory | Brandon Poplstein</title>
+<meta name="description" content="AI Operating Rhythm Advisory: $5,000 per month. Build one useful AI workflow inside your team's operating rhythm, starting with a paid 30-day engagement. Built for companies running on EOS." />
 <link rel="canonical" href="https://brandonpoplstein.com/consulting">
-<!-- favicon: bp-favicon-256.png from the Brand Asset Kit -->
 <link rel="icon" type="image/png" href="assets/bp-favicon-256.png">
 <link rel="apple-touch-icon" href="assets/bp-favicon-256.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,30 +28,23 @@
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
   section{padding:96px 0;position:relative}
   @media(max-width:640px){section{padding:64px 0}}
-
-  /* type */
   h1,h2,h3,h4{letter-spacing:-.02em;line-height:1.07;font-weight:800}
-  h1{font-size:clamp(34px,6vw,60px)}
-  h2{font-size:clamp(28px,4.4vw,44px)}
+  h1{font-size:clamp(34px,5.6vw,58px)}
+  h2{font-size:clamp(28px,4.2vw,42px)}
   .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--green);font-weight:500}
   .lead{font-size:clamp(17px,2vw,20px);color:var(--muted);line-height:1.5}
-  .muted{color:var(--muted)}
   .mint{color:var(--green)}
-
-  /* buttons */
-  .btn{display:inline-flex;align-items:center;gap:9px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:15px;cursor:pointer;border:1.6px solid transparent;transition:.2s cubic-bezier(.2,.7,.2,1);white-space:nowrap;font-family:inherit}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:15px;cursor:pointer;border:1.6px solid transparent;transition:.2s cubic-bezier(.2,.7,.2,1);white-space:nowrap;font-family:inherit}
   .btn-ink{background:var(--ink);color:var(--paper)}
   .btn-ink:hover{transform:translateY(-2px);background:#26262b;box-shadow:0 12px 28px rgba(14,14,16,.22)}
   .btn-mint{background:var(--mint);color:var(--ink);font-weight:800;box-shadow:0 8px 22px rgba(62,222,111,.32)}
   .btn-mint:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(62,222,111,.45)}
   .btn-ghost{background:transparent;border-color:var(--ink);color:var(--ink)}
   .btn-ghost:hover{background:var(--ink);color:var(--paper)}
-  .btn-block{width:100%;justify-content:center}
-
-  /* reveal */
   .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
   .reveal.in{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}*{animation:none!important;transition:none!important}}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--green);outline-offset:3px}
 
   /* NAV (same black bar as the rest of the site) */
   header{position:sticky;top:0;z-index:60;background:#000;border-bottom:1px solid rgba(245,245,247,.08);transition:.3s}
@@ -62,6 +54,7 @@
   .site-links a{font-size:14px;font-weight:600;color:#ABADAE;transition:.2s}
   .site-links a:hover{color:#F5F5F7}
   .site-links a.active{color:#3EDE6F}
+  .site-links .ext{font-size:11px;opacity:.6;margin-left:3px}
   .bplk{display:inline-flex;align-items:center;gap:12px}
   .bplk-mark{height:auto;display:block;flex:none}
   header .bplk-mark{width:34px}
@@ -80,6 +73,8 @@
   .site-nav.open .nav-toggle span:nth-child(2){opacity:0}
   .site-nav.open .nav-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
   @media(max-width:600px){
+    h1,h2,h3{text-wrap:balance}
+    h1 br,h2 br{display:none}
     .nav-toggle{display:flex}
     .site-links{position:absolute;top:100%;left:0;right:0;z-index:5;flex-direction:column;align-items:stretch;gap:0;background:#0c0c0e;border-bottom:1px solid #1c1c1e;box-shadow:0 24px 44px rgba(0,0,0,.55);padding:6px 0;max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:max-height .3s ease,opacity .25s ease}
     .site-nav.open .site-links{max-height:75vh;opacity:1;visibility:visible}
@@ -87,158 +82,170 @@
     .site-links a.active{color:#3EDE6F}
   }
   @media(prefers-reduced-motion:reduce){.bp-beat,.bp-glow{animation:none}}
-  /* AVATAR orbit — About headshot (wow) */
-  .avatar-wrap{display:flex;justify-content:center;position:relative}
-  .avatar{position:relative;width:300px;max-width:78vw;aspect-ratio:1/1;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 32%,#eef8f1,#e7e7eb)}
-  .avatar::before{content:"";position:absolute;inset:-3px;border-radius:50%;background:linear-gradient(135deg,#6DF79A,#3EDE6F,#16A34A);z-index:-1}
-  .avatar .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 14%;border-radius:50%;z-index:2}
-  .avatar .ring{position:absolute;inset:-12px;border-radius:50%;border:1px solid rgba(62,222,111,.4);animation:radar 3.4s ease-out infinite;z-index:1}
-  .avatar .ring:nth-of-type(2){animation-delay:1.7s}
-  @keyframes radar{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.22);opacity:0}}
-  .avatar .orbit{position:absolute;inset:-8px;border-radius:50%;z-index:3;animation:spin 14s linear infinite}
-  .avatar .orbit::before{content:"";position:absolute;top:-6px;left:50%;transform:translateX(-50%);width:13px;height:13px;border-radius:50%;background:#3EDE6F;box-shadow:0 0 14px rgba(62,222,111,.9)}
-  .avatar .orbit.r2{animation-duration:20s;animation-direction:reverse}
-  .avatar .orbit.r2::before{width:8px;height:8px;background:#16A34A;top:auto;bottom:-4px}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  @media(prefers-reduced-motion:reduce){.avatar .ring,.avatar .orbit{animation:none}}
-  /* hero photo */
-  .shot-frame{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 80px rgba(14,14,16,.12);background:radial-gradient(120% 90% at 70% 0,rgba(62,222,111,.12),transparent 55%),linear-gradient(160deg,#fff,#ececef)}
-  .shot-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 8%}
+
   /* HERO */
   .hero{padding:72px 0 84px}
   .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:54px;align-items:center}
   @media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:40px}}
   .hero h1{margin:14px 0 0}
-  .hero .lead{margin-top:20px;max-width:30ch}
-  .hero .cred{margin-top:18px;font-size:15.5px;color:var(--muted);max-width:46ch}
-  .hero .cred b{color:var(--ink);font-weight:600}
-  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
-  /* headshot */
+  .hero .lead{margin-top:20px;max-width:42ch}
+  .price-pill{display:inline-flex;align-items:center;gap:12px;margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 10px 30px rgba(14,14,16,.06)}
+  .price-pill .amt{font-size:24px;font-weight:800;letter-spacing:-.02em}
+  .price-pill .amt small{font-size:14px;font-weight:600;color:var(--muted);letter-spacing:0}
+  .price-pill .sep{width:1px;height:28px;background:var(--line)}
+  .price-pill .st{font-size:13.5px;color:var(--muted);line-height:1.35}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
   .shot{position:relative}
-  .shot-ph{aspect-ratio:4/5;border-radius:20px;background:
-      radial-gradient(120% 90% at 70% 0,rgba(62,222,111,.12),transparent 55%),
-      linear-gradient(160deg,#fff,#ececef);
-      border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
-      box-shadow:0 40px 80px rgba(14,14,16,.10);overflow:hidden}
-  .shot-ph .bpmark{width:64px;height:64px;opacity:.9}
-  .shot-ph .ph-label{font-family:var(--mono);font-size:12px;color:var(--muted)}
-  .shot-ph .ph-dim{font-family:var(--mono);font-size:11px;color:#a6a6ac}
-  .shot-cap{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:14px;color:var(--muted)}
-  .shot-cap .bpmark{width:24px;height:24px;flex:none}
-  .shot-cap b{color:var(--ink);font-weight:600}
+  .shot-frame{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 80px rgba(14,14,16,.12);background:radial-gradient(120% 90% at 70% 0,rgba(62,222,111,.12),transparent 55%),linear-gradient(160deg,#fff,#ececef)}
+  .shot-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 8%}
+  .brief-chip{position:absolute;left:-28px;bottom:34px;width:260px;background:var(--ink);color:var(--paper);border-radius:14px;padding:14px 16px;box-shadow:0 24px 50px rgba(14,14,16,.35);animation:bob 5.5s ease-in-out infinite}
+  .brief-chip .k{font-family:var(--mono);font-size:10.5px;color:var(--mint)}
+  .brief-chip b{display:block;font-size:14px;margin-top:4px}
+  .brief-chip ul{list-style:none;margin-top:8px;display:flex;flex-direction:column;gap:5px}
+  .brief-chip li{font-size:12px;color:#c9c9cd;padding-left:14px;position:relative}
+  .brief-chip li::before{content:"";position:absolute;left:0;top:5px;width:6px;height:6px;border-radius:50%;background:var(--mint)}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  @media(max-width:860px){.brief-chip{left:12px;bottom:12px}}
 
   /* PROBLEM */
   .problem{background:var(--ink);color:var(--paper)}
   .problem .eyebrow{color:var(--mint)}
-  .problem h2{margin:12px 0 18px;max-width:18ch}
+  .problem h2{margin:12px 0 18px;max-width:22ch}
   .problem h2 .mint{color:var(--mint)}
-  .problem p{color:#c9c9cd;font-size:clamp(17px,2.2vw,21px);max-width:60ch;line-height:1.5}
+  .problem p{color:#c9c9cd;font-size:clamp(17px,2.2vw,20px);max-width:62ch;line-height:1.55}
   .problem .resolve{color:var(--paper);font-weight:600;margin-top:18px}
 
-  /* DOORS — the centerpiece */
-  .doors-head{text-align:center;max-width:42ch;margin:0 auto}
-  .doors-head h2{margin-top:8px}
-  .doors-head h2 .mint{color:var(--green)}
-  .doors-head p{margin-top:14px}
-  .doors{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start;margin-top:54px}
-  @media(max-width:880px){.doors{grid-template-columns:1fr;max-width:540px;margin-inline:auto}}
-  .door{position:relative;overflow:hidden;min-height:610px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 26px;transition:box-shadow .25s,transform .25s,border-color .25s;display:flex;flex-direction:column}
-  .door::after{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#6DF79A,#16A34A);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
-  .door:hover{transform:translateY(-4px);box-shadow:0 26px 56px rgba(14,14,16,.10);border-color:#d6d8dc}
-  .door:hover::after,.door.open::after{transform:scaleX(1)}
-  .door.open{border-color:#cfd2d6;box-shadow:0 26px 56px rgba(14,14,16,.12)}
-  .door-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
-  .door-ico{width:46px;height:46px;border-radius:13px;background:rgba(62,222,111,.12);border:1px solid rgba(62,222,111,.32);display:flex;align-items:center;justify-content:center;color:var(--green);flex:none}
-  .door-ico svg{width:24px;height:24px;display:block}
-  .door-no{font-family:var(--mono);font-size:28px;font-weight:500;color:#d4d5da;letter-spacing:-.03em;line-height:1}
-  .door-name{font-size:22px;font-weight:800;letter-spacing:-.015em}
-  .door-tag{font-family:var(--mono);font-size:13px;color:var(--green);margin-top:5px;letter-spacing:.02em}
-  .door-scarcity{display:flex;align-items:flex-start;gap:9px;width:100%;margin:16px 0 2px;padding:11px 13px;border-radius:12px;background:rgba(62,222,111,.1);border:1px solid rgba(62,222,111,.34);font-size:12.5px;font-weight:600;color:var(--ink);line-height:1.4}
-  .door-scarcity .dot{width:7px;height:7px;border-radius:50%;background:var(--green);flex:none;margin-top:5px;box-shadow:0 0 0 0 rgba(22,163,74,.5);animation:pulse 2.2s infinite}
-  .door-scarcity b{font-weight:800;white-space:nowrap}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(22,163,74,.5)}70%{box-shadow:0 0 0 7px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
-  .door-foryou{margin-top:16px;font-size:14.5px;color:var(--ink)}
-  .door-foryou b{font-weight:700}
-  .door-sum{margin-top:10px;font-size:14.5px;color:var(--muted);line-height:1.5}
-  .door-toggle{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;background:var(--soft);border:1px solid transparent;border-radius:11px;padding:12px 15px;font-family:inherit;font-size:13.5px;font-weight:700;color:var(--ink);cursor:pointer;transition:.2s}
-  .door-toggle:hover{background:#e7e7ea;border-color:#dcdce0}
-  .door-toggle .chev{transition:transform .3s;flex:none;color:var(--green)}
-  .door.open .door-toggle .chev{transform:rotate(180deg)}
-  .door-panel{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.2,.7,.2,1)}
-  .door.open .door-panel{max-height:1400px}
-  .door-panel-inner{padding-top:22px}
-  .panel-h{font-family:var(--mono);font-size:11px;color:var(--green);margin:0 0 12px;letter-spacing:.04em}
-  .door ol.steps{list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:14px;margin-bottom:22px}
-  .door ol.steps li{counter-increment:s;position:relative;padding-left:34px;font-size:14px;color:var(--muted);line-height:1.5}
-  .door ol.steps li::before{content:counter(s);position:absolute;left:0;top:-1px;width:24px;height:24px;border-radius:7px;background:var(--ink);color:var(--paper);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
-  .door ol.steps li b{color:var(--ink);font-weight:700}
-  .door ul.gets{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:24px}
-  .door ul.gets li{position:relative;padding-left:26px;font-size:14px;color:var(--ink);line-height:1.45}
-  .door ul.gets li::before{content:"";position:absolute;left:0;top:7px;width:9px;height:9px;border-radius:2px;background:var(--mint);border:1px solid var(--green)}
-  .door .door-cta .btn{margin-top:18px}
+  /* FIT */
+  .fit{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:44px}
+  @media(max-width:880px){.fit{grid-template-columns:1fr}}
+  .fit-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+  .fit-card.primary{border-color:rgba(22,163,74,.4);box-shadow:0 20px 50px rgba(22,163,74,.08);position:relative;overflow:hidden}
+  .fit-card.primary::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#6DF79A,#16A34A)}
+  .fit-card .k{font-family:var(--mono);font-size:11.5px;color:var(--green)}
+  .fit-card.no .k{color:#9a9aa0}
+  .fit-card h3{font-size:20px;margin:8px 0 12px}
+  .fit-card p{font-size:15px;color:var(--muted);line-height:1.55}
+  .fit-card ul{list-style:none;display:flex;flex-direction:column;gap:9px;margin-top:4px}
+  .fit-card li{font-size:14.5px;color:var(--muted);padding-left:20px;position:relative;line-height:1.45}
+  .fit-card li::before{content:"";position:absolute;left:0;top:8px;width:9px;height:2px;background:#b9b9bf}
+
+  /* WORKFLOW */
+  .wf-head{max-width:60ch}
+  .wf-head p{margin-top:14px}
+  .loop{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:46px;position:relative}
+  @media(max-width:880px){.loop{grid-template-columns:1fr;gap:14px}}
+  .step{position:relative;background:var(--card);border:1px solid var(--line);padding:28px 26px}
+  .step:first-child{border-radius:18px 0 0 18px}
+  .step:last-child{border-radius:0 18px 18px 0}
+  .step+.step{border-left:0}
+  @media(max-width:880px){.step,.step:first-child,.step:last-child{border-radius:18px}.step+.step{border-left:1px solid var(--line)}}
+  .step .when{font-family:var(--mono);font-size:11.5px;color:var(--green)}
+  .step .stage-no{position:absolute;top:22px;right:22px;font-family:var(--mono);font-size:26px;color:#d4d5da;line-height:1}
+  .step h3{font-size:21px;margin:8px 0 10px}
+  .step p{font-size:14.5px;color:var(--muted);line-height:1.5}
+  .step .eos{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:13px;color:var(--ink)}
+  .step .eos span{font-family:var(--mono);font-size:10.5px;color:var(--green);display:block;margin-bottom:3px;letter-spacing:.04em}
+  .step .arrow{position:absolute;right:-15px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--mint);color:var(--ink);display:flex;align-items:center;justify-content:center;z-index:2;box-shadow:0 6px 16px rgba(62,222,111,.45)}
+  @media(max-width:880px){.step .arrow{display:none}}
+  .wf-note{display:flex;gap:14px;align-items:flex-start;margin-top:18px;background:var(--soft);border-radius:14px;padding:16px 18px;font-size:14.5px;color:var(--ink);line-height:1.5}
+  .wf-note svg{flex:none;margin-top:2px}
+  .alts{margin-top:28px}
+  .alts .k{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+  .alts ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .alts li{font-size:13.5px;font-weight:600;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+  .alts li.prod{border-color:rgba(22,163,74,.35);background:rgba(62,222,111,.08)}
+
+  /* SCOPE */
+  .scope{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .scope-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;align-items:start;margin-top:10px}
+  @media(max-width:880px){.scope-grid{grid-template-columns:1fr;gap:30px}}
+  .price-card{position:sticky;top:84px;background:var(--ink);color:var(--paper);border-radius:22px;padding:34px;overflow:hidden}
+  @media(max-width:880px){.price-card{position:relative;top:0}}
+  .price-card::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 0% 0%,rgba(62,222,111,.22),transparent 60%);pointer-events:none}
+  .price-card>*{position:relative}
+  .price-card .k{font-family:var(--mono);font-size:11.5px;color:var(--mint)}
+  .price-card h3{font-size:24px;margin-top:8px;line-height:1.2}
+  .price-card .amt{font-size:56px;font-weight:800;letter-spacing:-.04em;line-height:1;margin-top:22px}
+  .price-card .amt small{font-size:17px;font-weight:600;color:#9a9aa0;letter-spacing:0}
+  .price-card p{color:#c9c9cd;font-size:15px;margin-top:12px;line-height:1.5}
+  .price-card .spots{display:flex;align-items:center;gap:9px;margin-top:20px;font-size:13.5px;color:var(--paper);background:rgba(62,222,111,.12);border:1px solid rgba(62,222,111,.3);border-radius:12px;padding:11px 13px}
+  .price-card .spots .dot{width:8px;height:8px;border-radius:50%;background:var(--mint);flex:none;animation:pulse 2.2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(62,222,111,.5)}70%{box-shadow:0 0 0 8px rgba(62,222,111,0)}100%{box-shadow:0 0 0 0 rgba(62,222,111,0)}}
+  .price-card .btn{width:100%;margin-top:22px}
+  .scope-table{border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .row{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+  .row:last-child{border-bottom:0}
+  .row.head{background:var(--soft)}
+  .row.head div{font-family:var(--mono);font-size:11.5px;color:var(--muted);padding:12px 18px}
+  .row.head div:first-child{color:var(--green)}
+  .row div{padding:15px 18px;font-size:14.5px;line-height:1.45}
+  .row div+div{border-left:1px solid var(--line);color:var(--muted)}
+  @media(max-width:560px){.row{grid-template-columns:1fr}.row div+div{border-left:0;border-top:1px dashed var(--line)}.row.head{display:none}.row div:first-child::before{content:"Included: ";font-weight:700;color:var(--green)}.row div+div::before{content:"Boundary: ";font-weight:700;color:var(--ink)}}
+  .gates{margin-top:18px;display:flex;gap:14px;align-items:flex-start;border:1px solid rgba(22,163,74,.35);background:rgba(62,222,111,.07);border-radius:14px;padding:16px 18px;font-size:14.5px;line-height:1.5}
+  .gates svg{flex:none;margin-top:1px}
+
+  /* 30 DAYS */
+  .days{position:relative;margin-top:46px;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  @media(max-width:900px){.days{grid-template-columns:1fr}}
+  .days::before{content:"";position:absolute;left:0;right:0;top:19px;height:2px;background:var(--line)}
+  .days .fill{position:absolute;left:0;top:19px;height:2px;width:0;background:linear-gradient(90deg,#6DF79A,#16A34A);transition:width 1.8s cubic-bezier(.2,.7,.2,1)}
+  .days.in .fill{width:100%}
+  @media(max-width:900px){.days::before,.days .fill{display:none}}
+  .day{position:relative}
+  .day .dot{width:40px;height:40px;border-radius:50%;background:var(--card);border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:13px;font-weight:600;position:relative;z-index:1;transition:.5s}
+  .days.in .day .dot{border-color:var(--green);background:var(--ink);color:var(--mint)}
+  .day:nth-child(2) .dot{transition-delay:.2s}.day:nth-child(3) .dot{transition-delay:.55s}.day:nth-child(4) .dot{transition-delay:.9s}.day:nth-child(5) .dot{transition-delay:1.25s}.day:nth-child(6) .dot{transition-delay:1.6s}
+  .day .when{font-family:var(--mono);font-size:11px;color:var(--green);margin-top:16px}
+  .day h3{font-size:17px;margin-top:5px}
+  .day p{font-size:14px;color:var(--muted);margin-top:6px;line-height:1.5}
+
   /* PROOF */
   .proof{background:var(--ink);color:var(--paper)}
   .proof .eyebrow{color:var(--mint)}
-  .proof h2{margin:12px 0 0;max-width:20ch}
+  .proof h2{margin:12px 0 0;max-width:22ch}
   .proof h2 .mint{color:var(--mint)}
   .proof-lead{margin-top:22px;max-width:62ch;color:#c9c9cd;font-size:17px;line-height:1.6}
   .proof-lead b{color:var(--paper);font-weight:600}
-  .broke{margin-top:30px;background:#0b0b0d;border:1px solid #26262b;border-left:3px solid var(--mint);border-radius:14px;padding:26px 28px;max-width:760px}
-  .broke .lbl{font-family:var(--mono);font-size:12px;color:var(--mint);margin-bottom:12px}
-  .broke p{font-size:14.5px;color:#cdcdd2;line-height:1.65;margin-bottom:14px}
-  .broke p:last-child{margin-bottom:0}
-  .broke .rule{color:var(--paper);font-weight:600}
-  .results{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;max-width:820px;list-style:none}
-  @media(max-width:680px){.results{grid-template-columns:1fr}}
-  .results li{position:relative;padding-left:26px;font-size:14.5px;color:#d4d4d9;line-height:1.5}
-  .results li::before{content:"";position:absolute;left:0;top:8px;width:8px;height:8px;border-radius:50%;background:var(--mint)}
+  .proof .more{margin-top:26px;font-size:15px;color:#c9c9cd}
+  .proof .more a{color:var(--mint);font-weight:600;border-bottom:1px solid rgba(62,222,111,.35)}
 
-  /* PLAYBOOK opt-in */
-  .playbook .pb-card{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:48px;box-shadow:0 30px 70px rgba(14,14,16,.08)}
-  @media(max-width:840px){.playbook .pb-card{grid-template-columns:1fr;gap:34px;padding:32px}}
-  .playbook h2{font-size:clamp(26px,3.4vw,38px)}
-  .playbook .pb-sub{margin-top:14px;color:var(--muted);font-size:16.5px;line-height:1.55;max-width:46ch}
-  .pb-inside{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}
-  .pb-inside li{font-size:12.5px;font-weight:600;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:7px 13px}
-  .pb-form{display:flex;gap:10px;flex-wrap:wrap}
-  .pb-form input{flex:1;min-width:220px;padding:15px 18px;border-radius:12px;background:var(--paper);border:1.5px solid var(--line);color:var(--ink);font-family:inherit;font-size:15px;transition:.2s}
-  .pb-form input::placeholder{color:#9a9aa0}
-  .pb-form input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(62,222,111,.18)}
-  .pb-note{font-size:12.5px;color:var(--muted);margin-top:12px}
-  .pb-ok{display:none;background:rgba(62,222,111,.12);border:1px solid rgba(62,222,111,.4);border-radius:13px;padding:18px 20px;font-size:15px;font-weight:600;color:var(--ink);line-height:1.45}
-  .pb-form.hide,.pb-note.hide{display:none}
-  .pb-ok.show{display:block}
-  /* playbook cover mock */
-  .pb-cover{position:relative;display:flex;justify-content:center}
-  .pb-cover .doc{position:relative;width:100%;max-width:300px;background:var(--ink);color:var(--paper);border-radius:16px;padding:30px 28px;box-shadow:0 34px 70px rgba(14,14,16,.3);transform:rotate(-1.6deg);transition:.45s cubic-bezier(.2,.7,.2,1);overflow:hidden}
-  .pb-cover:hover .doc{transform:rotate(0) translateY(-4px)}
-  .pb-cover .doc::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--mint)}
-  .pb-cover .doc .k{font-family:var(--mono);font-size:10.5px;color:var(--mint);letter-spacing:.04em}
-  .pb-cover .doc h3{font-size:22px;line-height:1.15;margin:12px 0 16px;color:var(--paper)}
-  .pb-cover .doc .ln{height:8px;border-radius:4px;background:#2a2a2c;margin-bottom:8px}
-  .pb-cover .doc .ln.s{width:78%}.pb-cover .doc .ln.xs{width:52%}
-  .pb-cover .doc .free{margin-top:18px;display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:11px;color:#cdcdd2}
-  .pb-badge{position:absolute;top:-14px;right:4px;background:var(--mint);color:var(--ink);font-size:11px;font-weight:800;letter-spacing:.04em;padding:8px 14px;border-radius:999px;transform:rotate(4deg);box-shadow:0 12px 28px rgba(62,222,111,.4);z-index:2}
+  /* APPLY */
+  .apply-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+  @media(max-width:880px){.apply-grid{grid-template-columns:1fr;gap:30px}}
+  .apply-copy p{margin-top:14px}
+  .next{list-style:none;counter-reset:n;display:flex;flex-direction:column;gap:14px;margin-top:26px}
+  .next li{counter-increment:n;position:relative;padding-left:40px;font-size:15px;color:var(--muted);line-height:1.5}
+  .next li::before{content:counter(n);position:absolute;left:0;top:-1px;width:26px;height:26px;border-radius:8px;background:var(--ink);color:var(--mint);font-size:12.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .next li b{color:var(--ink)}
+  .form-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px;box-shadow:0 30px 70px rgba(14,14,16,.08)}
+  @media(max-width:560px){.form-card{padding:22px}}
+  .f-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:560px){.f-grid{grid-template-columns:1fr}}
+  .f-grid .full{grid-column:1/-1}
+  .field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}
+  .field label span{font-weight:500;color:var(--muted)}
+  .field input,.field select,.field textarea{width:100%;padding:13px 14px;border-radius:11px;background:var(--paper);border:1.5px solid var(--line);color:var(--ink);font-family:inherit;font-size:15px;transition:.2s;appearance:none;-webkit-appearance:none}
+  .field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235b5b62' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:16px;padding-right:38px}
+  .field textarea{min-height:104px;resize:vertical;line-height:1.5}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(62,222,111,.18)}
+  .field.err input,.field.err select,.field.err textarea{border-color:#e0564f}
+  .form-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:22px}
+  .form-foot p{font-size:13px;color:var(--muted);max-width:36ch}
+  .apply-ok{display:none;text-align:center;padding:30px 10px}
+  .apply-ok.show{display:block}
+  .apply-ok .check{width:58px;height:58px;border-radius:50%;background:var(--mint);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;box-shadow:0 12px 30px rgba(62,222,111,.45)}
+  .apply-ok h3{font-size:24px}
+  .apply-ok p{color:var(--muted);margin-top:10px;font-size:15.5px}
+  .hide{display:none!important}
 
-  /* ABOUT */
-  .about-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:50px;align-items:center}
-  @media(max-width:820px){.about-grid{grid-template-columns:1fr;gap:34px;text-align:center;justify-items:center}}
-  .about-shot{width:260px;max-width:100%;aspect-ratio:1/1;border-radius:20px;background:radial-gradient(120% 90% at 70% 0,rgba(62,222,111,.12),transparent 55%),linear-gradient(160deg,#fff,#ececef);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;box-shadow:0 30px 60px rgba(14,14,16,.1)}
-  .about-shot .bpmark{width:48px;height:48px}
-  .about-shot .ph-label{font-family:var(--mono);font-size:11px;color:var(--muted)}
-  .about p{font-size:16.5px;color:var(--ink);line-height:1.6;margin-top:16px}
-  .about p:first-of-type{margin-top:18px}
-  .about .signoff{margin-top:18px;font-family:var(--mono);font-size:14px;color:var(--green)}
-
-  /* FINAL CTA */
-  .final{text-align:center}
-  .final h2{max-width:20ch;margin:8px auto 0}
-  .final .lead{margin:16px auto 0;max-width:50ch}
-  .final-offers{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:34px}
-  .final-offers .btn{min-width:170px;justify-content:center}
-  .final-alt{margin-top:26px;font-size:15px;color:var(--muted)}
-  .final-alt a{color:var(--green);font-weight:600;border-bottom:1px solid rgba(22,163,74,.3)}
-  .final-alt a:hover{border-color:var(--green)}
+  /* FAQ */
+  .faq{max-width:780px;margin:40px auto 0}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 2px;font-size:17px;font-weight:700}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-family:var(--mono);font-size:22px;color:var(--green);transition:transform .25s;flex:none}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq details p{padding:0 2px 20px;color:var(--muted);font-size:15.5px;line-height:1.6;max-width:66ch}
 
   /* FOOTER */
   footer{background:var(--ink);color:var(--paper);padding:56px 0 40px}
@@ -248,14 +255,20 @@
   .foot-brand .bpmark{width:34px;height:34px}
   .foot-brand b{font-weight:700;font-size:16px}
   .foot-brand .sub{font-family:var(--mono);font-size:11px;color:var(--mint);letter-spacing:.08em;margin-top:2px;display:block}
+  .foot-nav{display:flex;gap:20px;flex-wrap:wrap;margin-top:18px;font-size:14px;color:#bdbdc2}
+  .foot-nav a:hover{color:var(--mint)}
   .foot-social{display:flex;gap:14px;margin-top:16px}
   .foot-social a{width:38px;height:38px;border-radius:10px;border:1px solid #2a2a2c;display:flex;align-items:center;justify-content:center;color:#cdcdd2;transition:.2s}
   .foot-social a:hover{color:var(--ink);background:var(--mint);border-color:var(--mint)}
-  .foot-optin{max-width:340px}
+  .foot-optin{max-width:360px}
   .foot-optin label{font-size:13px;color:#bdbdc2;display:block;margin-bottom:10px;font-weight:600}
-  .foot-optin .pb-form input{background:#0b0b0d;border-color:#2a2a2c;color:var(--paper)}
-  .foot-optin .pb-form input::placeholder{color:#74747a}
-  .foot-optin .pb-ok{background:rgba(62,222,111,.12);border-color:#2a5a3a;color:var(--paper)}
+  .foot-optin label b{color:var(--paper)}
+  .nl-form{display:flex;gap:10px;flex-wrap:wrap}
+  .nl-form input{flex:1;min-width:190px;padding:13px 16px;border-radius:12px;background:#0b0b0d;border:1.5px solid #2a2a2c;color:var(--paper);font-family:inherit;font-size:15px}
+  .nl-form input::placeholder{color:#74747a}
+  .nl-form input:focus{outline:none;border-color:var(--mint)}
+  .nl-ok{display:none;background:rgba(62,222,111,.12);border:1px solid #2a5a3a;border-radius:12px;padding:14px 16px;font-size:14px;font-weight:600;color:var(--paper)}
+  .nl-ok.show{display:block}
   .foot-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;margin-top:42px;padding-top:24px;border-top:1px solid #26262b;font-size:13px;color:#9a9aa0}
   .foot-bottom .tagline{font-family:var(--mono);color:var(--mint)}
 </style>
@@ -265,12 +278,12 @@
 <!-- ============ NAV ============ -->
 <header id="hdr">
   <div class="wrap site-nav">
-    <a href="/" class="site-brand"><span class="bplk"><svg class="bplk-mark" viewBox="3.70 2.45 30 30" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brandon Poplstein, The AI-native operator"><path d="M9 27.5 V5.5 H17 A6 6 0 0 1 17 17.5 H9" stroke="#F5F5F7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><g transform="translate(18 19) scale(0.5)"><g class="bp-beat"><g class="bp-glow"><path d="M 6.447 0 C 2.892 0 0 2.882 0 6.425 L 0 8.753 L 15.217 8.753 L 15.217 23.918 L 17.553 23.918 C 21.108 23.918 24 21.036 24 17.494 L 24 0 L 6.447 0 Z M 17.895 21.231 L 17.895 6.084 L 2.696 6.084 C 2.869 4.173 4.487 2.672 6.447 2.672 L 21.319 2.672 L 21.319 17.494 C 21.319 19.449 19.812 21.059 17.895 21.231 Z" fill="#3EDE6F"></path><path d="M 10.186 13.787 C 9.067 12.703 7.589 12.104 6.027 12.104 C 5.998 12.104 5.97 12.104 5.941 12.104 C 4.345 12.126 2.854 12.765 1.744 13.902 C -0.55 16.255 -0.497 20.028 1.862 22.317 C 2.98 23.401 4.458 24 6.023 24 C 6.052 24 6.08 24 6.109 24 C 7.705 23.978 9.196 23.339 10.306 22.202 C 11.415 21.065 12.014 19.561 11.992 17.971 C 11.968 16.379 11.327 14.893 10.186 13.787 Z M 9.225 18.007 C 9.236 18.86 8.917 19.665 8.32 20.276 C 7.725 20.886 6.924 21.229 6.067 21.24 C 6.052 21.24 6.036 21.24 6.021 21.24 C 5.179 21.24 4.392 20.921 3.79 20.338 C 3.178 19.745 2.834 18.947 2.823 18.093 C 2.812 17.239 3.131 16.434 3.728 15.824 C 4.356 15.18 5.191 14.86 6.025 14.86 C 6.831 14.86 7.636 15.16 8.257 15.762 C 8.868 16.357 9.212 17.153 9.225 18.007 Z" fill="#3EDE6F"></path></g></g></g></svg><span class="bplk-div"></span><span class="bplk-txt"><span class="bplk-name">Brandon Poplstein</span><span class="bplk-tag">The AI-native operator</span></span></span></a>
+    <a href="/" class="site-brand"><span class="bplk"><svg class="bplk-mark" viewBox="3.70 2.45 30 30" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brandon Poplstein, The AI-native operator"><path d="M9 27.5 V5.5 H17 A6 6 0 0 1 17 17.5 H9" stroke="#F5F5F7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><g transform="translate(18 19) scale(0.5)"><g class="bp-beat"><g class="bp-glow"><path d="M 6.447 0 C 2.892 0 0 2.882 0 6.425 L 0 8.753 L 15.217 8.753 L 15.217 23.918 L 17.553 23.918 C 21.108 23.918 24 21.036 24 17.494 L 24 0 L 6.447 0 Z M 17.895 21.231 L 17.895 6.084 L 2.696 6.084 C 2.869 4.173 4.487 2.672 6.447 2.672 L 21.319 2.672 L 21.319 17.494 C 21.319 19.449 19.812 21.059 17.895 21.231 Z" fill="#3EDE6F"></path><path d="M 10.186 13.787 C 9.067 12.703 7.589 12.104 6.027 12.104 C 5.998 12.104 5.970 12.104 5.941 12.104 C 4.345 12.126 2.854 12.765 1.744 13.902 C -0.55 16.255 -0.497 20.028 1.862 22.317 C 2.98 23.401 4.458 24 6.023 24 C 6.052 24 6.08 24 6.109 24 C 7.705 23.978 9.196 23.339 10.306 22.202 C 11.415 21.065 12.014 19.561 11.992 17.971 C 11.968 16.379 11.327 14.893 10.186 13.787 Z M 9.225 18.007 C 9.236 18.86 8.917 19.665 8.32 20.276 C 7.725 20.886 6.924 21.229 6.067 21.24 C 6.052 21.24 6.036 21.24 6.021 21.24 C 5.179 21.24 4.392 20.921 3.79 20.338 C 3.178 19.745 2.834 18.947 2.823 18.093 C 2.812 17.239 3.131 16.434 3.728 15.824 C 4.356 15.18 5.191 14.86 6.025 14.86 C 6.831 14.86 7.636 15.16 8.257 15.762 C 8.868 16.357 9.212 17.153 9.225 18.007 Z" fill="#3EDE6F"></path></g></g></g></svg><span class="bplk-div"></span><span class="bplk-txt"><span class="bplk-name">Brandon Poplstein</span><span class="bplk-tag">The AI-native operator</span></span></span></a>
     <nav class="site-links">
-      <a href="/">About</a>
-      <a href="/salesai">SalesAi</a>
-      <a href="/consulting" class="active">Consulting</a>
-      <a href="/blog">Blog</a>
+      <a href="/">Home</a>
+      <a href="/consulting" class="active">Advisory</a>
+      <a href="https://github.com/bpoplstein1/ai-operating-skills" target="_blank" rel="noopener">Free Skills<span class="ext">&#8599;</span></a>
+      <a href="/newsletter">Newsletter</a>
     </nav>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
@@ -280,22 +293,27 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow reveal">// the AI-native operating system</span>
-      <h1 class="reveal">Three ways to go AI-native.</h1>
-      <p class="lead reveal">Learn the system, get the blueprint, or have it built with you.</p>
-      <p class="cred reveal">I've built multiple AI companies, including <b>SalesAI</b>. I run them on the same AI-native operating system I install for other teams.</p>
+      <span class="eyebrow reveal">// AI Operating Rhythm Advisory</span>
+      <h1 class="reveal">Already running on EOS? Put AI inside your <span class="mint">operating rhythm.</span></h1>
+      <p class="lead reveal">I help your team incorporate AI into the way it already runs, starting with one useful workflow and building from there.</p>
+      <div class="price-pill reveal">
+        <span class="amt">$5,000<small> / month</small></span>
+        <span class="sep"></span>
+        <span class="st">Starts with a paid<br>30-day engagement</span>
+      </div>
       <div class="hero-cta reveal">
-        <a href="#cards" class="btn btn-mint" data-scroll>See the three ways</a>
-        <a href="#playbook" class="btn btn-ghost" data-scroll>Get the free playbook</a>
+        <a href="#apply" class="btn btn-mint">Apply for Advisory</a>
+        <a href="#scope" class="btn btn-ghost">See what's included</a>
       </div>
     </div>
     <div class="shot reveal">
       <div class="shot-frame">
         <img class="shot-photo" src="assets/brandon-headshot.png" alt="Brandon Poplstein" />
       </div>
-      <div class="shot-cap">
-        <svg class="bpmark" viewBox="3.70 2.45 30 30" fill="none" aria-hidden="true"><path d="M9 27.5 V5.5 H17 A6 6 0 0 1 17 17.5 H9" stroke="#0E0E10" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><g transform="translate(18 19) scale(0.5)"><path d="M 6.447 0 C 2.892 0 0 2.882 0 6.425 L 0 8.753 L 15.217 8.753 L 15.217 23.918 L 17.553 23.918 C 21.108 23.918 24 21.036 24 17.494 L 24 0 L 6.447 0 Z M 17.895 21.231 L 17.895 6.084 L 2.696 6.084 C 2.869 4.173 4.487 2.672 6.447 2.672 L 21.319 2.672 L 21.319 17.494 C 21.319 19.449 19.812 21.059 17.895 21.231 Z" fill="#16A34A"></path><path d="M 10.186 13.787 C 9.067 12.703 7.589 12.104 6.027 12.104 C 5.998 12.104 5.97 12.104 5.941 12.104 C 4.345 12.126 2.854 12.765 1.744 13.902 C -0.55 16.255 -0.497 20.028 1.862 22.317 C 2.98 23.401 4.458 24 6.023 24 C 6.052 24 6.08 24 6.109 24 C 7.705 23.978 9.196 23.339 10.306 22.202 C 11.415 21.065 12.014 19.561 11.992 17.971 C 11.968 16.379 11.327 14.893 10.186 13.787 Z M 9.225 18.007 C 9.236 18.86 8.917 19.665 8.32 20.276 C 7.725 20.886 6.924 21.229 6.067 21.24 C 6.052 21.24 6.036 21.24 6.021 21.24 C 5.179 21.24 4.392 20.921 3.79 20.338 C 3.178 19.745 2.834 18.947 2.823 18.093 C 2.812 17.239 3.131 16.434 3.728 15.824 C 4.356 15.18 5.191 14.86 6.025 14.86 C 6.831 14.86 7.636 15.16 8.257 15.762 C 8.868 16.357 9.212 17.153 9.225 18.007 Z" fill="#16A34A"></path></g></svg>
-        <span><b>Brandon Poplstein</b> · The AI-native operator</span>
+      <div class="brief-chip" aria-hidden="true">
+        <span class="k">8:00 AM &middot; MORNING BRIEF</span>
+        <b>Top 3 today</b>
+        <ul><li>Prep the scorecard review</li><li>Unblock the pilot owner</li><li>Close two open issues</li></ul>
       </div>
     </div>
   </div>
@@ -304,124 +322,125 @@
 <!-- ============ PROBLEM ============ -->
 <section class="problem">
   <div class="wrap">
-    <span class="eyebrow reveal">the problem</span>
-    <h2 class="reveal">AI is stuck at <span class="mint">scattered experiments</span> that never become how you operate.</h2>
-    <p class="reveal">Everyone is prompting on their own and getting their own results. There's no single source of truth for agents to act on, and no shared way to keep a human in the loop where it counts.</p>
-    <p class="resolve reveal">Any of the three ways below moves you out of that.</p>
+    <span class="eyebrow reveal">// the problem</span>
+    <h2 class="reveal">Your rhythm is solid. The <span class="mint">coordination around it</span> still runs on people.</h2>
+    <p class="reveal">The weekly meeting, the priorities, and the scorecard work. The prep, the follow-through, and the "where are we on that" still live in scattered notes, inboxes, and someone's memory. Meanwhile AI shows up as one-off experiments that never become part of how the team runs.</p>
+    <p class="resolve reveal">The fix isn't more AI tools. It's one useful workflow, built into the rhythm you already have.</p>
   </div>
 </section>
 
-<!-- ============ THREE DOORS ============ -->
-<section id="cards">
+<!-- ============ FIT ============ -->
+<section id="fit">
   <div class="wrap">
-    <div class="doors-head">
-      <span class="eyebrow reveal">// ways to work together</span>
-      <h2 class="reveal">Three doors, <span class="mint">one operating system</span></h2>
-      <p class="lead reveal">Start where you are: learn it, plan it, or have it built.</p>
+    <span class="eyebrow reveal">// who it's for</span>
+    <h2 class="reveal" style="margin-top:8px">Built for one kind of team.</h2>
+    <div class="fit">
+      <div class="fit-card primary reveal">
+        <span class="k">best fit</span>
+        <h3>Growing companies running on EOS</h3>
+        <p>A founder or operational leader with fragmented information, repetitive coordination work, and an internal owner who can put changes into practice.</p>
+      </div>
+      <div class="fit-card reveal">
+        <span class="k">also a fit</span>
+        <h3>Small software companies</h3>
+        <p>A founder or product leader with the same problem, when the standard scope fits. Product teams can start with customer evidence instead.</p>
+      </div>
+      <div class="fit-card no reveal">
+        <span class="k">not a fit</span>
+        <h3>If you need something else</h3>
+        <ul>
+          <li>Custom software built for you</li>
+          <li>A company-wide rollout on day one</li>
+          <li>No one internal to own the workflow</li>
+          <li>Guaranteed savings or headcount cuts</li>
+        </ul>
+      </div>
     </div>
-    <div class="doors">
+  </div>
+</section>
 
-      <!-- Card A — OS Workshop -->
-      <article class="door reveal">
-        <div class="door-top"><span class="door-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1 2.7 3 6 3s6-2 6-3v-5"/></svg></span><span class="door-no">01</span></div>
-        <div class="door-name">OS Workshop</div>
-        <div class="door-tag">Learn it.</div>
-        <p class="door-foryou"><b>For you if</b> you or your team is experimenting with AI on its own and you want one shared way to think, plus a real place to start.</p>
-        <p class="door-sum">A private, one-on-one or team-facing intensive that teaches the operating model behind incorporating AI into your everyday processes, and sends you or your team off with the framework to use it.</p>
-        <button class="door-toggle" aria-expanded="false" aria-controls="panel-workshop">
-          <span class="toggle-label">How it works + what you get</span>
-          <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="door-panel" id="panel-workshop" role="region" aria-label="OS Workshop details" aria-hidden="true">
-          <div class="door-panel-inner">
-            <p class="panel-h">How it works</p>
-            <ol class="steps">
-              <li><b>Intake.</b> A short questionnaire on your tools and workflows, so the session is about your operation, not a generic deck.</li>
-              <li><b>The session.</b> Half-day, or two 90-minute blocks, private to you or your team: the brain, the agent fleet, the orchestration layer, the guardrails, and then we map your first agent live.</li>
-              <li><b>You keep it.</b> A recording, the framework and playbook, and a shortlist of the highest-value agents for you to build first.</li>
-            </ol>
-            <p class="panel-h">What you walk away with</p>
-            <ul class="gets">
-              <li>A shared mental model across your whole process.</li>
-              <li>A framework and playbook they keep and reuse.</li>
-              <li>A shortlist of your own first agents to build.</li>
-              <li>A clear-eyed view of what breaks, and how to gate agents so it doesn't.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="door-cta">
-          <a class="btn btn-ink btn-block" href="https://calendly.com/brandon-poplstein/os-workshop-discovery-call" target="_blank" rel="noopener">Book a discovery call</a>
-        </div>
-      </article>
+<!-- ============ STARTING WORKFLOW ============ -->
+<section id="workflow" style="padding-top:0">
+  <div class="wrap">
+    <div class="wf-head">
+      <span class="eyebrow reveal">// the starting workflow</span>
+      <h2 class="reveal" style="margin-top:8px">Start with an AI chief of staff.</h2>
+      <p class="lead reveal">It's the routine I run every day. We start with the morning brief, and once it's useful, the debrief closes the loop and the Sunday plan sets the week.</p>
+    </div>
+    <div class="loop">
+      <div class="step reveal">
+        <span class="stage-no">01</span>
+        <span class="when">WEEKDAYS &middot; 8:00 AM</span>
+        <h3>Morning Brief</h3>
+        <p>Your top three, active workstreams, meeting prep, and the decisions waiting on you, ready before you sit down.</p>
+        <div class="eos"><span>IN YOUR RHYTHM</span>Today's work, tied back to your quarterly priorities.</div>
+        <span class="arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="step reveal">
+        <span class="stage-no">02</span>
+        <span class="when">WEEKDAYS &middot; 5:00 PM</span>
+        <h3>End-of-Day Debrief</h3>
+        <p>Decisions logged, commitments filed, workstreams updated, and tomorrow's short list written.</p>
+        <div class="eos"><span>IN YOUR RHYTHM</span>To-dos and issues captured for your next weekly meeting.</div>
+        <span class="arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="step reveal">
+        <span class="stage-no">03</span>
+        <span class="when">SUNDAY &middot; 12:00 PM</span>
+        <h3>Weekly Planning</h3>
+        <p>Last week scored against your goals, one bottleneck named, and next week's top three set.</p>
+        <div class="eos"><span>IN YOUR RHYTHM</span>A scorecard and priorities check before Monday starts.</div>
+      </div>
+    </div>
+    <div class="wf-note reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span><b>AI drafts and summarizes. Your people decide.</b> Designated owners review important outputs and keep ownership of every decision. Nothing changes a shared system without approval.</span></div>
+    <div class="alts reveal">
+      <span class="k">Other starting points</span>
+      <ul><li>Meeting follow-through</li><li>Priority updates</li><li>Metrics commentary</li><li>Shared knowledge retrieval</li><li class="prod">Customer evidence synthesis (product teams)</li></ul>
+    </div>
+  </div>
+</section>
 
-      <!-- Card B — OS Advisory -->
-      <article class="door reveal">
-        <div class="door-top"><span class="door-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.6 8.4-2.3 5-5 2.3 2.3-5z"/></svg></span><span class="door-no">02</span></div>
-        <div class="door-name">OS Advisory</div>
-        <div class="door-tag">Plan it.</div>
-        <p class="door-foryou"><b>For you if</b> you or your team can build, but you want the right architecture up front and a sounding board so you build it right the first time.</p>
-        <p class="door-sum">The blueprint for your AI-native operating system, plus a direct line to an operator who runs one, while you do the building.</p>
-        <button class="door-toggle" aria-expanded="false" aria-controls="panel-advisory">
-          <span class="toggle-label">How it works + what you get</span>
-          <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="door-panel" id="panel-advisory" role="region" aria-label="OS Advisory details" aria-hidden="true">
-          <div class="door-panel-inner">
-            <p class="panel-h">How it works</p>
-            <ol class="steps">
-              <li><b>Blueprint sprint</b> (1 to 2 weeks). I diagnose your workflows and the systems you run on, design the full architecture (brain, fleet, orchestration, guardrails, SOPs), and hand you a sequenced roadmap.</li>
-              <li><b>Operator-on-call</b> (optional, monthly). Async access to me for the decisions that matter, plus a monthly working session, while you build.</li>
-            </ol>
-            <p class="panel-h">What you walk away with</p>
-            <ul class="gets">
-              <li>A complete system architecture designed for your stack.</li>
-              <li>A sequenced build roadmap: what to build first, second, third, and why.</li>
-              <li>A second set of eyes on the expensive decisions, before they reach production.</li>
-              <li>A structure that enables you to build it right the first time, skipping the costly trial and error.</li>
-            </ul>
-          </div>
+<!-- ============ SCOPE + PRICE ============ -->
+<section class="scope" id="scope">
+  <div class="wrap">
+    <span class="eyebrow reveal">// scope and price</span>
+    <h2 class="reveal" style="margin:8px 0 34px">Clear scope. Published price.</h2>
+    <div class="scope-grid">
+      <div class="price-card reveal">
+        <span class="k">AI Operating Rhythm Advisory</span>
+        <h3>Your AI chief of staff, built together.</h3>
+        <div class="amt">$5,000<small> / month</small></div>
+        <p>Begin with a paid 30-day engagement. Continue monthly when there's a valuable next objective, or conclude at the month-end review.</p>
+        <div class="spots"><span class="dot"></span>I work with two advisory clients at a time.</div>
+        <a href="#apply" class="btn btn-mint">Apply for Advisory</a>
+      </div>
+      <div>
+        <div class="scope-table reveal">
+          <div class="row head"><div>Included</div><div>Boundary</div></div>
+          <div class="row"><div>Two 60-minute working sessions each month</div><div>Guided implementation. Your team owns day-to-day operation.</div></div>
+          <div class="row"><div>One consolidated written review each month</div><div>No unlimited messaging or on-call support</div></div>
+          <div class="row"><div>Your chief of staff connected to your calendar, email, team chat, meeting notes, and project board</div><div>Connected in stages: the morning brief first, then the debrief and weekly plan</div></div>
+          <div class="row"><div>Workflow instructions, knowledge structure, and an improvement backlog</div><div>No custom software development or company-wide implementation</div></div>
+          <div class="row"><div>A baseline and an agreed success measure</div><div>No guaranteed savings, headcount reductions, or business results</div></div>
         </div>
-        <div class="door-cta">
-          <a class="btn btn-ink btn-block" href="https://calendly.com/brandon-poplstein/os-workshop-discovery-call" target="_blank" rel="noopener">Book a discovery call</a>
-        </div>
-      </article>
+        <div class="gates reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Independent practice supporting companies that run on EOS. Not affiliated with or certified by EOS Worldwide.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-      <!-- Card C — OS Install (gated + scarce) -->
-      <article class="door reveal">
-        <div class="door-top"><span class="door-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 7.5 12 2 3 7.5v9L12 22l9-5.5z"/><path d="m3 7.5 9 5.5 9-5.5"/><path d="M12 13v9"/></svg></span><span class="door-no">03</span></div>
-        <div class="door-name">OS Install</div>
-        <div class="door-tag">Have it built.</div>
-        <!-- EDITABLE: keep the "Currently booking" month current -->
-        <div class="door-scarcity"><span class="dot"></span><span>I take 2 to 3 builds per month. Currently booking <b id="booking-month">August</b>.</span></div>
-        <p class="door-foryou"><b>For you if</b> you're early in bringing AI into your business and you want the system built with you and handed over, not figured out alone.</p>
-        <p class="door-sum">I embed with your team for 6 to 8 weeks and build a working AI-native operating system inside your business, then train your team to run it.</p>
-        <button class="door-toggle" aria-expanded="false" aria-controls="panel-install">
-          <span class="toggle-label">How it works + what you get</span>
-          <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="door-panel" id="panel-install" role="region" aria-label="OS Install details" aria-hidden="true">
-          <div class="door-panel-inner">
-            <p class="panel-h">How it works</p>
-            <ol class="steps">
-              <li><b>Strategy call.</b> A few quick questions when you book, then a 30-minute call to confirm fit and scope before we commit. No separate application to fill out.</li>
-              <li><b>Diagnose</b> (Week 1). We map your workflows and the systems you run on, pick the highest-value loops, and define one clear success metric.</li>
-              <li><b>Build</b> (Weeks 2 to 6). We stand up the brain, build 1 to 2 agent workflows into production, wire the orchestration layer across your tools, and put the guardrails in place, together with your people.</li>
-              <li><b>Transfer</b> (Weeks 7 to 8). We train your team to use it, keep the source of truth updated, and keep a human in the loop. You get the SOPs and the runbook, and then I get out of the way.</li>
-            </ol>
-            <p class="panel-h">What you walk away with</p>
-            <ul class="gets">
-              <li>A working AI-native operating system, live in production, not a slide deck.</li>
-              <li>1 to 2 real agent workflows doing meaningful work behind guardrails.</li>
-              <li>The full system installed: the brain, the agent fleet, the orchestration layer, the guardrails, and the SOPs.</li>
-              <li>A team trained to own and extend it without me.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="door-cta">
-          <a class="btn btn-ink btn-block" href="https://calendly.com/brandon-poplstein/os-install-discovery-call" target="_blank" rel="noopener">Book a strategy call</a>
-        </div>
-      </article>
-
+<!-- ============ FIRST 30 DAYS ============ -->
+<section id="days">
+  <div class="wrap">
+    <span class="eyebrow reveal">// the first 30 days</span>
+    <h2 class="reveal" style="margin-top:8px">From intake to a working routine.</h2>
+    <div class="days" id="daysRail">
+      <span class="fill"></span>
+      <div class="day reveal"><div class="dot">1</div><div class="when">BEFORE WE START</div><h3>Intake</h3><p>We identify the recurring problem, the internal owner, your tools, access needs, and the baseline.</p></div>
+      <div class="day reveal"><div class="dot">2</div><div class="when">SESSION ONE</div><h3>Map and build</h3><p>We map the workflow together and build its first version.</p></div>
+      <div class="day reveal"><div class="dot">3</div><div class="when">CLIENT TRIAL</div><h3>Use it for real</h3><p>Your owner runs it on real work and records what worked and what failed.</p></div>
+      <div class="day reveal"><div class="dot">4</div><div class="when">SESSION TWO</div><h3>Improve and hand off</h3><p>We fix what broke, document ownership, and set the review routine.</p></div>
+      <div class="day reveal"><div class="dot">5</div><div class="when">MONTH-END</div><h3>Review</h3><p>We compare results with the baseline, then agree on the next objective or conclude.</p></div>
     </div>
   </div>
 </section>
@@ -429,94 +448,69 @@
 <!-- ============ PROOF ============ -->
 <section class="proof" id="proof">
   <div class="wrap">
-    <span class="eyebrow reveal">proof</span>
-    <h2 class="reveal">I don't advise on this.<br><span class="mint">I operate it.</span></h2>
-    <p class="proof-lead reveal">I run product at an AI company on top of a fleet of agents I built myself. My thinking lives in one place, and the agents read it: they keep every tool my team uses in sync, turn decisions into tickets, keep the docs current, and even draft my published writing from the week's real work. I spend my time on judgment instead of logistics. When I install this for a company, I'm not handing over a theory. <b>I'm transferring the system I depend on every day, including the parts I had to fix the hard way.</b></p>
-
-    <div class="broke reveal">
-      <div class="lbl">// what broke</div>
-      <p>Early on I gave a sync agent too much autonomy, and it confidently pushed half-formed notes to a surface my whole team reads as truth. Later, a different agent quietly edited a live shared document nobody asked it to touch. Nothing it wrote was even wrong, which is the unsettling part.</p>
-      <p class="rule">The rule I now build everything on, and install for every client: an agent never writes to a trusted, shared surface without explicit permission. It can draft, it can stage, it can suggest. It cannot silently change a thing the team treats as canonical.</p>
-      <p>That is the difference between an AI demo and an AI system in production. Knowing where to put the gates is most of the job.</p>
-    </div>
-
-    <ul class="results reveal">
-      <li>A decision written once now propagates to every tool automatically. The copy-paste tax is gone.</li>
-      <li>The wiki and roadmap stay current without anyone maintaining them by hand.</li>
-      <li>I walk into planning with an agent-drafted breakdown to react to, instead of a blank page to fill.</li>
-      <li>Agents move fast where it's cheap and pause for a human where it's expensive, so nothing canonical gets silently changed.</li>
-      <li>My hours moved off logistics and onto judgment: what to build, why, and what to say no to.</li>
-    </ul>
+    <span class="eyebrow reveal">// proof</span>
+    <h2 class="reveal">I don't just advise on this.<br><span class="mint">I run my week on it.</span></h2>
+    <p class="proof-lead reveal">My morning brief, end-of-day debrief, and Sunday plan all read from one source of truth: my daily notes, my active workstreams, and my goals. I built a software company past $500K in monthly recurring revenue, and today I lead product at SalesAi. <b>What I set up with your team is the routine I depend on every day.</b></p>
+    <p class="more reveal">See the routine run on a fictional company: <a href="/#routine">watch the demo</a>.</p>
   </div>
 </section>
 
-<!-- ============ FREE RESOURCE (opt-in) ============ -->
-<section class="playbook" id="playbook">
-  <div class="wrap">
-    <div class="pb-card reveal">
-      <div>
-        <span class="eyebrow">free resource</span>
-        <h2 style="margin-top:12px">Not ready to talk? Steal my playbook.</h2>
-        <p class="pb-sub">The exact operating model I use to run an AI-native company, free. Drop your email and I'll send over <b style="color:var(--ink)">The AI-Native Operating System Playbook</b>.</p>
-        <ul class="pb-inside">
-          <li>The brain</li><li>The agent fleet</li><li>The orchestration layer</li><li>Guardrails + a human in the loop</li><li>SOPs</li><li>Your first agent</li>
-        </ul>
-        <!-- TODO: set the form action + JS FORM_ENDPOINT to your email tool (ConvertKit / MailerLite / Beehiiv) -->
-        <form class="pb-form" action="REPLACE_WITH_EMAIL_TOOL_FORM_ACTION" method="post" novalidate>
-          <input type="email" name="email" placeholder="you@company.com" autocomplete="email" aria-label="Your email" required />
-          <button type="submit" class="btn btn-mint">Get the free playbook</button>
-        </form>
-        <p class="pb-note">No spam. The playbook, then occasional notes on building AI-native. Unsubscribe anytime.</p>
-        <div class="pb-ok" role="status">You're in. Check your inbox for the playbook in a minute. (If it's not there, check spam.)</div>
-      </div>
-      <div class="pb-cover">
-        <span class="pb-badge">FREE</span>
-        <div class="doc">
-          <div class="k">// playbook</div>
-          <h3>The AI-Native Operating System</h3>
-          <div class="ln"></div><div class="ln"></div><div class="ln s"></div>
-          <div class="ln" style="margin-top:16px"></div><div class="ln xs"></div>
-          <div class="free">How to run a company on a fleet of agents</div>
+<!-- ============ APPLY ============ -->
+<section id="apply">
+  <div class="wrap apply-grid">
+    <div class="apply-copy">
+      <span class="eyebrow reveal">// apply</span>
+      <h2 class="reveal" style="margin-top:8px">Apply for Advisory.</h2>
+      <p class="lead reveal">Takes about three minutes. I read every application myself.</p>
+      <ol class="next reveal">
+        <li><b>You apply.</b> Tell me about your team and the recurring problem.</li>
+        <li><b>I review it</b> within two business days.</li>
+        <li><b>If it's a fit,</b> you get a link to a 20-minute fit call.</li>
+        <li><b>You get a short written outline</b> of the engagement to decide on.</li>
+      </ol>
+    </div>
+    <div class="form-card reveal">
+      <!-- TODO: set APPLY_ENDPOINT in the script below (e.g. a Tally or Formspree endpoint). While empty, submissions open a prefilled email so no application is lost. -->
+      <form id="applyForm" novalidate>
+        <div class="f-grid">
+          <div class="field"><label for="a-name">Name</label><input id="a-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="a-email">Work email</label><input id="a-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="a-role">Your role</label><input id="a-role" name="role" placeholder="Founder, COO, Integrator..." required></div>
+          <div class="field"><label for="a-size">Company size</label>
+            <select id="a-size" name="company_size" required><option value="">Select</option><option>1 to 10 people</option><option>11 to 50 people</option><option>51 to 200 people</option><option>201+ people</option></select></div>
+          <div class="field"><label for="a-fw">Operating framework</label>
+            <select id="a-fw" name="framework" required><option value="">Select</option><option>EOS</option><option>Scaling Up</option><option>OKRs</option><option>Our own system</option><option>None yet</option></select></div>
+          <div class="field"><label for="a-budget">Budget</label>
+            <select id="a-budget" name="budget" required><option value="">Select</option><option>$5,000/month works</option><option>Need to discuss</option><option>Not in budget yet</option></select></div>
+          <div class="field full"><label for="a-problem">The recurring problem <span>(what eats your team's time every week?)</span></label><textarea id="a-problem" name="problem" required></textarea></div>
+          <div class="field"><label for="a-tools">Current tools</label><input id="a-tools" name="tools" placeholder="Slack, Google, Notion, Asana..." required></div>
+          <div class="field"><label for="a-owner">Implementation owner</label><input id="a-owner" name="owner" placeholder="Who would own this internally?" required></div>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ ABOUT ============ -->
-<section class="about" id="about">
-  <div class="wrap about-grid">
-    <div>
-      <div class="avatar-wrap">
-        <div class="avatar">
-          <span class="ring"></span><span class="ring"></span>
-          <span class="orbit"></span><span class="orbit r2"></span>
-          <img class="photo" src="assets/brandon-headshot.png" alt="Brandon Poplstein" />
+        <div class="form-foot">
+          <p>Qualified applicants get a link to a 20-minute fit call.</p>
+          <button type="submit" class="btn btn-mint">Submit application</button>
         </div>
+      </form>
+      <div class="apply-ok" role="status">
+        <div class="check"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E0E10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div>
+        <h3>Application received.</h3>
+        <p id="applyMsg">I'll review it within two business days. If it's a fit, you'll get a link to book a 20-minute fit call.</p>
       </div>
-    </div>
-    <div>
-      <span class="eyebrow reveal">about</span>
-      <p class="reveal">I'm Brandon Poplstein, and I build AI companies for a living.</p>
-      <p class="reveal">I've started multiple of them, including SalesAI, where I lead product. Somewhere along the way I stopped using AI like a fancy autocomplete and started running my actual operation on it: a team of agents I built myself, doing real work every day. One source of truth, narrow agents, a human in the loop where it counts.</p>
-      <p class="reveal">That system is what I now install for other founders and operators. I'm not an advisor theorizing about where this is headed. I run an AI-native company, and I show the work, including the parts that break.</p>
-      <p class="signoff reveal">What building actually looks like.</p>
     </div>
   </div>
 </section>
 
-<!-- ============ FINAL CTA ============ -->
-<section class="final" id="contact">
+<!-- ============ FAQ ============ -->
+<section id="faq" style="padding-top:0">
   <div class="wrap">
-    <span class="eyebrow reveal">get started</span>
-    <h2 class="reveal">Not sure which fits? Book a call and we'll figure it out.</h2>
-    <p class="lead reveal">Pick the door that matches where you are, or just book a call and we'll find it together.</p>
-    <div class="final-offers reveal">
-      <a class="btn btn-ghost" href="https://calendly.com/brandon-poplstein/os-workshop-discovery-call" target="_blank" rel="noopener" aria-label="OS Workshop — book a discovery call">OS Workshop</a>
-      <a class="btn btn-ghost" href="https://calendly.com/brandon-poplstein/os-workshop-discovery-call" target="_blank" rel="noopener" aria-label="OS Advisory — book a discovery call">OS Advisory</a>
-      <a class="btn btn-ink" href="https://calendly.com/brandon-poplstein/os-install-discovery-call" target="_blank" rel="noopener" aria-label="OS Install — book a strategy call">OS Install</a>
+    <div style="text-align:center"><span class="eyebrow reveal">// questions</span><h2 class="reveal" style="margin-top:8px">Before you apply</h2></div>
+    <div class="faq reveal">
+      <details><summary>Do I need to be running on EOS?</summary><p>No. EOS teams are the best fit because the routine maps cleanly onto a weekly meeting, quarterly priorities, and a scorecard. Small software teams with the same coordination problem are a good fit too.</p></details>
+      <details><summary>Will you build it for us?</summary><p>We build the first version together in our working sessions, and your internal owner runs it. This is guided implementation, not custom software development or a done-for-you rollout.</p></details>
+      <details><summary>What tools does it work with?</summary><p>The tools your team already runs on: your calendar, email, team chat, meeting notes, and project board. We connect them in stages, starting with what the morning brief needs, so each piece is useful before the next one goes in.</p></details>
+      <details><summary>What happens after 30 days?</summary><p>At the month-end review we compare results with the baseline. If there's a valuable next objective, we continue monthly. If not, we conclude and you keep everything we built.</p></details>
+      <details><summary>Do you guarantee results?</summary><p>No. We set a baseline and an agreed success measure up front and review against it honestly. I don't promise savings, headcount reductions, or business outcomes.</p></details>
     </div>
-    <p class="final-alt reveal">Not ready to talk? <a href="#playbook" data-scroll>Get the free playbook</a>. Prefer email? <a href="mailto:brandon@brandonpoplstein.com">brandon@brandonpoplstein.com</a>.</p>
   </div>
 </section>
 
@@ -526,26 +520,27 @@
     <div class="foot-top">
       <div>
         <div class="foot-brand">
-          <svg class="bpmark" viewBox="3.70 2.45 30 30" fill="none" aria-hidden="true"><path d="M9 27.5 V5.5 H17 A6 6 0 0 1 17 17.5 H9" stroke="#F5F5F7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><g transform="translate(18 19) scale(0.5)"><path d="M 6.447 0 C 2.892 0 0 2.882 0 6.425 L 0 8.753 L 15.217 8.753 L 15.217 23.918 L 17.553 23.918 C 21.108 23.918 24 21.036 24 17.494 L 24 0 L 6.447 0 Z M 17.895 21.231 L 17.895 6.084 L 2.696 6.084 C 2.869 4.173 4.487 2.672 6.447 2.672 L 21.319 2.672 L 21.319 17.494 C 21.319 19.449 19.812 21.059 17.895 21.231 Z" fill="#3EDE6F"></path><path d="M 10.186 13.787 C 9.067 12.703 7.589 12.104 6.027 12.104 C 5.998 12.104 5.97 12.104 5.941 12.104 C 4.345 12.126 2.854 12.765 1.744 13.902 C -0.55 16.255 -0.497 20.028 1.862 22.317 C 2.98 23.401 4.458 24 6.023 24 C 6.052 24 6.08 24 6.109 24 C 7.705 23.978 9.196 23.339 10.306 22.202 C 11.415 21.065 12.014 19.561 11.992 17.971 C 11.968 16.379 11.327 14.893 10.186 13.787 Z M 9.225 18.007 C 9.236 18.86 8.917 19.665 8.32 20.276 C 7.725 20.886 6.924 21.229 6.067 21.24 C 6.052 21.24 6.036 21.24 6.021 21.24 C 5.179 21.24 4.392 20.921 3.79 20.338 C 3.178 19.745 2.834 18.947 2.823 18.093 C 2.812 17.239 3.131 16.434 3.728 15.824 C 4.356 15.18 5.191 14.86 6.025 14.86 C 6.831 14.86 7.636 15.16 8.257 15.762 C 8.868 16.357 9.212 17.153 9.225 18.007 Z" fill="#3EDE6F"></path></g></svg>
+          <svg class="bpmark" viewBox="3.70 2.45 30 30" fill="none" aria-hidden="true"><path d="M9 27.5 V5.5 H17 A6 6 0 0 1 17 17.5 H9" stroke="#F5F5F7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path><g transform="translate(18 19) scale(0.5)"><path d="M 6.447 0 C 2.892 0 0 2.882 0 6.425 L 0 8.753 L 15.217 8.753 L 15.217 23.918 L 17.553 23.918 C 21.108 23.918 24 21.036 24 17.494 L 24 0 L 6.447 0 Z M 17.895 21.231 L 17.895 6.084 L 2.696 6.084 C 2.869 4.173 4.487 2.672 6.447 2.672 L 21.319 2.672 L 21.319 17.494 C 21.319 19.449 19.812 21.059 17.895 21.231 Z" fill="#3EDE6F"></path><path d="M 10.186 13.787 C 9.067 12.703 7.589 12.104 6.027 12.104 C 5.998 12.104 5.970 12.104 5.941 12.104 C 4.345 12.126 2.854 12.765 1.744 13.902 C -0.55 16.255 -0.497 20.028 1.862 22.317 C 2.98 23.401 4.458 24 6.023 24 C 6.052 24 6.08 24 6.109 24 C 7.705 23.978 9.196 23.339 10.306 22.202 C 11.415 21.065 12.014 19.561 11.992 17.971 C 11.968 16.379 11.327 14.893 10.186 13.787 Z M 9.225 18.007 C 9.236 18.86 8.917 19.665 8.32 20.276 C 7.725 20.886 6.924 21.229 6.067 21.24 C 6.052 21.24 6.036 21.24 6.021 21.24 C 5.179 21.24 4.392 20.921 3.79 20.338 C 3.178 19.745 2.834 18.947 2.823 18.093 C 2.812 17.239 3.131 16.434 3.728 15.824 C 4.356 15.18 5.191 14.86 6.025 14.86 C 6.831 14.86 7.636 15.16 8.257 15.762 C 8.868 16.357 9.212 17.153 9.225 18.007 Z" fill="#3EDE6F"></path></g></svg>
           <div><b>Brandon Poplstein</b><span class="sub">THE AI-NATIVE OPERATOR</span></div>
         </div>
+        <nav class="foot-nav"><a href="/">Home</a><a href="/consulting">Advisory</a><a href="https://github.com/bpoplstein1/ai-operating-skills" target="_blank" rel="noopener">Free Skills</a><a href="/newsletter">Newsletter</a><a href="/salesai">SalesAi</a><a href="mailto:brandon@brandonpoplstein.com">Contact</a></nav>
         <div class="foot-social">
           <a href="https://www.linkedin.com/in/brandon-poplstein-0b3914315/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.06 3.77-2.06C20.4 8.64 22 10.5 22 14v7h-4v-6.2c0-1.48-.03-3.4-2.07-3.4-2.07 0-2.39 1.62-2.39 3.3V21H9z"/></svg></a>
           <a href="https://x.com/poplstein_" target="_blank" rel="noopener" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2H21.5l-7.5 8.57L22.5 22h-6.9l-4.6-6.02L5.7 22H2.44l8-9.15L1.5 2h7.06l4.18 5.52zM17.1 20h1.8L7.04 3.9H5.1z"/></svg></a>
         </div>
       </div>
       <div class="foot-optin">
-        <label for="foot-email">Get the playbook + the newsletter</label>
-        <!-- TODO: same email-tool action as above -->
-        <form class="pb-form" action="REPLACE_WITH_EMAIL_TOOL_FORM_ACTION" method="post" novalidate>
+        <label for="foot-email"><b>The Output</b>, plus The Ai Chief of Staff Playbook free when you subscribe</label>
+        <!-- TODO: beehiiv. Same NEWSLETTER_ENDPOINT as the homepage. -->
+        <form class="nl-form" novalidate>
           <input id="foot-email" type="email" name="email" placeholder="you@company.com" autocomplete="email" aria-label="Your email" required />
           <button type="submit" class="btn btn-mint">Subscribe</button>
         </form>
-        <div class="pb-ok" role="status">You're in. Check your inbox.</div>
+        <div class="nl-ok" role="status">You're in. Check your inbox.</div>
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© 2026 Brandon Poplstein</span>
+      <span>&copy; 2026 Brandon Poplstein</span>
       <span class="tagline">What building actually looks like.</span>
     </div>
   </div>
@@ -563,56 +558,60 @@
   window.addEventListener('resize',function(){if(window.innerWidth>600)close();});
 })();
 
-// ---- smooth scroll for in-page CTAs (with sticky-nav offset) ----
+// ---- smooth scroll for in-page CTAs ----
 document.querySelectorAll('a[href^="#"]').forEach(function(a){
   a.addEventListener('click',function(e){
-    var id=a.getAttribute('href'); if(!id||id.charAt(0)!=='#'||id.length<2)return;
+    var id=a.getAttribute('href'); if(!id||id.length<2)return;
     var t=document.querySelector(id); if(!t)return;
     e.preventDefault();
-    var y=t.getBoundingClientRect().top+window.pageYOffset-64;
-    window.scrollTo({top:Math.max(y,0),behavior:'smooth'});
+    window.scrollTo({top:Math.max(t.getBoundingClientRect().top+window.pageYOffset-64,0),behavior:'smooth'});
     history.replaceState(null,'',id);
   });
 });
 
 // ---- reveal on scroll ----
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.14});
-document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=(i%3*60)+'ms';io.observe(el);});
+document.querySelectorAll('.reveal,#daysRail').forEach(function(el,i){if(el.classList.contains('reveal'))el.style.transitionDelay=(i%3*60)+'ms';io.observe(el);});
 
-// ---- accordion cards (keyboard-accessible via native <button>) ----
-document.querySelectorAll('.door-toggle').forEach(function(btn){
-  var card=btn.closest('.door');
-  var panel=document.getElementById(btn.getAttribute('aria-controls'));
-  var label=btn.querySelector('.toggle-label');
-  btn.addEventListener('click',function(){
-    var open=card.classList.toggle('open');
-    btn.setAttribute('aria-expanded',open?'true':'false');
-    panel.setAttribute('aria-hidden',open?'false':'true');
-    label.textContent=open?'Close':'How it works + what you get';
-  });
-});
-
-// ---- email opt-in forms ----
-// TODO: replace FORM_ENDPOINT (and each <form action> above) with the Beehiiv embed endpoint once the publication is configured.
-// While empty, submissions fall back to a prefilled email handoff so no lead is silently lost.
+// ---- application form ----
+// TODO: set APPLY_ENDPOINT (Tally/Formspree). While empty, the application opens as a prefilled email.
 (function(){
-  var FORM_ENDPOINT='';
-  document.querySelectorAll('.pb-form').forEach(function(f){
-    var ok=f.parentNode.querySelector('.pb-ok');
-    var note=f.parentNode.querySelector('.pb-note');
-    var em=f.querySelector('input[type=email]');
-    function done(){f.classList.add('hide');if(note)note.classList.add('hide');if(ok)ok.classList.add('show');}
+  var APPLY_ENDPOINT='';
+  var f=document.getElementById('applyForm'); if(!f)return;
+  var ok=document.querySelector('.apply-ok'),msg=document.getElementById('applyMsg');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=null;
+    f.querySelectorAll('[required]').forEach(function(el){
+      var v=(el.value||'').trim(),fld=el.closest('.field'),invalid=!v||(el.type==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v));
+      fld.classList.toggle('err',invalid); if(invalid&&!bad)bad=el;
+    });
+    if(bad){bad.focus();return;}
+    var data={};new FormData(f).forEach(function(v,k){data[k]=v;});
+    function done(){f.classList.add('hide');ok.classList.add('show');ok.scrollIntoView({behavior:'smooth',block:'center'});}
+    if(APPLY_ENDPOINT){
+      fetch(APPLY_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)}).then(done).catch(done);
+    } else {
+      var lines=['Name: '+data.name,'Email: '+data.email,'Role: '+data.role,'Company size: '+data.company_size,'Operating framework: '+data.framework,'Budget: '+data.budget,'Recurring problem: '+data.problem,'Current tools: '+data.tools,'Implementation owner: '+data.owner];
+      msg.textContent='One more step: your email app just opened with your application filled in. Hit send and I\'ll review it within two business days.';
+      location.href='mailto:brandon@brandonpoplstein.com?subject='+encodeURIComponent('Advisory application: '+data.name)+'&body='+encodeURIComponent(lines.join('\n'));
+      done();
+    }
+  });
+  f.querySelectorAll('[required]').forEach(function(el){el.addEventListener('input',function(){el.closest('.field').classList.remove('err');});});
+})();
+
+// ---- newsletter form (beehiiv) ----
+(function(){
+  var NEWSLETTER_ENDPOINT='';
+  document.querySelectorAll('.nl-form').forEach(function(f){
+    var ok=f.parentNode.querySelector('.nl-ok'),em=f.querySelector('input[type=email]');
     f.addEventListener('submit',function(e){
-      e.preventDefault();
-      var v=(em.value||'').trim();
+      e.preventDefault();var v=(em.value||'').trim();
       if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){em.focus();em.style.borderColor='#e0564f';return;}
-      if(FORM_ENDPOINT){
-        fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({email:v,source:'consulting-playbook'})}).then(done).catch(done);
-      } else {
-        if(ok)ok.textContent='One more step: your email app just opened with a pre-written note. Hit send and the playbook is on its way.';
-        window.location.href='mailto:brandon@brandonpoplstein.com?subject='+encodeURIComponent('Send me the AI-Native OS Playbook')+'&body='+encodeURIComponent('Please send the playbook to: '+v);
-        done();
-      }
+      function done(){f.classList.add('hide');ok.classList.add('show');}
+      if(NEWSLETTER_ENDPOINT){fetch(NEWSLETTER_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:v})}).then(done).catch(done);}
+      else{ok.textContent='Your email app just opened with a pre-written note. Hit send and you\'re subscribed.';location.href='mailto:brandon@brandonpoplstein.com?subject='+encodeURIComponent('Subscribe me to The Output')+'&body='+encodeURIComponent('Please subscribe: '+v);done();}
     });
     em.addEventListener('input',function(){em.style.borderColor='';});
   });
