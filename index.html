@@ -185,8 +185,6 @@
   .gate .approve span{font-size:12px;font-weight:700;border-radius:999px;padding:6px 12px;border:1px solid rgba(245,245,247,.16)}
   .gate .approve span.yes{background:var(--brand);color:var(--ink-on-green);border-color:var(--brand)}
   @media(max-width:560px){.gate{flex-wrap:wrap}.gate .approve{margin-left:0}}
-  .demo-foot{margin-top:18px;font-size:13px;color:var(--muted-2)}
-  .demo-foot a{color:var(--brand);font-weight:600}
 
   /* OFFER */
   .offer-card{margin-top:48px;display:grid;grid-template-columns:.78fr 1.22fr;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--panel)}
@@ -201,6 +199,8 @@
   .offer-l .promise{margin-top:22px;font-size:16px;color:#e4e5e7;line-height:1.55}
   .offer-l .cta{margin-top:auto;padding-top:28px;display:flex;flex-direction:column;gap:12px}
   .offer-l .cta .btn{justify-content:center}
+  .offer-l .other{font-size:13.5px;color:var(--muted);text-align:center;line-height:1.5;margin-top:4px}
+  .offer-l .other a{color:var(--brand);font-weight:600;border-bottom:1px solid rgba(62,222,111,.35)}
   .offer-l .spots{font-size:13px;color:var(--muted-2);text-align:center}
   .offer-r{padding:38px;display:flex;flex-direction:column;gap:24px}
   .offer-r h3{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--brand)}
@@ -350,7 +350,7 @@
           <a href="/consulting#apply" class="btn btn-primary">Apply for Advisory &nbsp;&rarr;</a>
           <a href="https://github.com/bpoplstein1/ai-operating-skills" target="_blank" rel="noopener" class="btn btn-ghost">Get the free skills</a>
         </div>
-        <p class="hero-note">Already running on EOS? <b>This was built with your weekly rhythm in mind.</b></p>
+        <p class="hero-note">Built for teams that run on a weekly rhythm, <b>whether that's EOS, Scaling Up, Shape Up, or Agile.</b></p>
       </div>
       <div class="avatar-wrap">
         <div class="avatar">
@@ -408,7 +408,6 @@
         <div class="gate"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3EDE6F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span id="gateTxt">Drafts only. Nothing changes a shared system without approval.</span><span class="approve" aria-hidden="true"><span>Edit</span><span class="yes">Approve</span></span></div>
       </div>
     </div>
-    <p class="demo-foot reveal">Northstar and everyone in it are fictional, the same example company used in the <a href="https://github.com/bpoplstein1/ai-operating-skills" target="_blank" rel="noopener">free skills</a>.</p>
   </div>
 </section>
 
@@ -429,6 +428,7 @@
         <div class="cta">
           <a href="/consulting#apply" class="btn btn-primary">Apply for Advisory &nbsp;&rarr;</a>
           <a href="/consulting" class="btn btn-ghost">See the full scope</a>
+          <span class="other">Have something other than a chief of staff in mind? <a href="/consulting?interest=other#apply">Apply anyway</a> and tell me what you're thinking.</span>
           <span class="spots">I work with two advisory clients at a time.</span>
         </div>
       </div>
@@ -445,7 +445,7 @@
         <div class="terms">
           <div><b>How we work</b>Two 60-minute build sessions and a written review each month. We set a baseline and a success measure, then connect your tools in stages.</div>
           <div class="no"><b>Not included</b>Custom software, a company-wide rollout on day one, on-call support, or guaranteed savings.</div>
-          <p class="eos-line">Built for companies running on EOS. Independent practice, not affiliated with or certified by EOS Worldwide.</p>
+          <p class="eos-line">Works with EOS, Scaling Up, Shape Up, and Agile. Independent practice, not affiliated with or certified by EOS Worldwide.</p>
         </div>
       </div>
     </div>

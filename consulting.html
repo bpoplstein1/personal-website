@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AI Operating Rhythm Advisory | Brandon Poplstein</title>
-<meta name="description" content="AI Operating Rhythm Advisory: $5,000 per month. Build one useful AI workflow inside your team's operating rhythm, starting with a paid 30-day engagement. Built for companies running on EOS." />
+<meta name="description" content="AI Operating Rhythm Advisory: $5,000 per month. Build an AI chief of staff into the rhythm your team already runs on, starting with a paid 30-day engagement. Works with EOS, Scaling Up, Shape Up, and Agile." />
 <link rel="canonical" href="https://brandonpoplstein.com/consulting">
 <link rel="icon" type="image/png" href="assets/bp-favicon-256.png">
 <link rel="apple-touch-icon" href="assets/bp-favicon-256.png">
@@ -90,22 +90,45 @@
   .hero h1{margin:14px 0 0}
   .hero .lead{margin-top:20px;max-width:42ch}
   .price-pill{display:inline-flex;align-items:center;gap:12px;margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 10px 30px rgba(14,14,16,.06)}
-  .price-pill .amt{font-size:24px;font-weight:800;letter-spacing:-.02em}
+  .price-pill .amt{font-size:24px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
   .price-pill .amt small{font-size:14px;font-weight:600;color:var(--muted);letter-spacing:0}
   .price-pill .sep{width:1px;height:28px;background:var(--line)}
   .price-pill .st{font-size:13.5px;color:var(--muted);line-height:1.35}
   .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-  .shot{position:relative}
-  .shot-frame{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 80px rgba(14,14,16,.12);background:radial-gradient(120% 90% at 70% 0,rgba(62,222,111,.12),transparent 55%),linear-gradient(160deg,#fff,#ececef)}
-  .shot-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 8%}
-  .brief-chip{position:absolute;left:-28px;bottom:34px;width:260px;background:var(--ink);color:var(--paper);border-radius:14px;padding:14px 16px;box-shadow:0 24px 50px rgba(14,14,16,.35);animation:bob 5.5s ease-in-out infinite}
-  .brief-chip .k{font-family:var(--mono);font-size:10.5px;color:var(--mint)}
-  .brief-chip b{display:block;font-size:14px;margin-top:4px}
-  .brief-chip ul{list-style:none;margin-top:8px;display:flex;flex-direction:column;gap:5px}
-  .brief-chip li{font-size:12px;color:#c9c9cd;padding-left:14px;position:relative}
-  .brief-chip li::before{content:"";position:absolute;left:0;top:5px;width:6px;height:6px;border-radius:50%;background:var(--mint)}
-  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-  @media(max-width:860px){.brief-chip{left:12px;bottom:12px}}
+  .fw{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px}
+  .fw span{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-right:2px}
+  .fw b,.fw i{font-style:normal;font-size:13px;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;white-space:nowrap}
+  .fw b{font-weight:700;background:rgba(62,222,111,.12);border-color:rgba(22,163,74,.45)}
+
+  .hero-card{position:relative;padding:34px 0 84px}
+  .hero-card .bg{position:absolute;inset:0 0 0 48px;border-radius:26px;background:radial-gradient(120% 90% at 85% 0,rgba(62,222,111,.24),transparent 60%),linear-gradient(160deg,#eef8f1,#e6e6ea);border:1px solid var(--line)}
+  .brief{position:relative;background:var(--ink);color:var(--paper);border-radius:18px;box-shadow:0 40px 80px rgba(14,14,16,.28);overflow:hidden;margin-right:40px}
+  .brief-top{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid #26262b}
+  .brief-top .k{font-family:var(--mono);font-size:11px;color:var(--mint);display:flex;align-items:center;gap:8px}
+  .brief-top .k i{width:7px;height:7px;border-radius:50%;background:var(--mint);animation:pulse 2.2s infinite}
+  .brief-top .d{font-family:var(--mono);font-size:11px;color:#9a9aa0}
+  .brief-body{padding:20px 22px 4px}
+  .brief-body h3{font-size:20px;letter-spacing:-.015em;line-height:1.2}
+  .bsec{margin-top:16px;opacity:0;transform:translateY(8px);transition:opacity .5s cubic-bezier(.2,.7,.2,1),transform .5s cubic-bezier(.2,.7,.2,1)}
+  .hero-card.in .bsec{opacity:1;transform:none}
+  .hero-card.in .bsec:nth-of-type(1){transition-delay:.35s}.hero-card.in .bsec:nth-of-type(2){transition-delay:.75s}.hero-card.in .bsec:nth-of-type(3){transition-delay:1.15s}
+  .bsec .lbl{font-family:var(--mono);font-size:10.5px;color:var(--mint);letter-spacing:.06em;margin-bottom:8px}
+  .bsec ul{list-style:none;display:flex;flex-direction:column;gap:7px}
+  .bsec li{font-size:13.5px;color:#d4d4d9;padding-left:17px;position:relative;line-height:1.4}
+  .bsec li::before{content:"";position:absolute;left:1px;top:6px;width:6px;height:6px;border-radius:2px;background:#3a3a40}
+  .bsec li.g::before,.bsec li.y::before,.bsec li.r::before{border-radius:50%;width:7px;height:7px;left:0}
+  .bsec li.g::before{background:var(--mint);box-shadow:0 0 7px rgba(62,222,111,.6)}
+  .bsec li.y::before{background:#ffbd2e}
+  .bsec li.r::before{background:#ff5f56}
+  .bsec li b{color:var(--paper);font-weight:600}
+  .brief-gate{display:flex;align-items:center;gap:9px;margin-top:18px;padding:12px 20px;border-top:1px solid #26262b;background:rgba(62,222,111,.06);font-size:12.5px;color:#c9c9cd}
+  .brief-gate .ap{margin-left:auto;font-size:11.5px;font-weight:700;background:var(--mint);color:var(--ink);border-radius:999px;padding:5px 12px}
+  .float-chip{position:absolute;right:0;bottom:0;z-index:2;white-space:nowrap;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 15px;box-shadow:0 20px 40px rgba(14,14,16,.14);animation:bob 5.5s ease-in-out infinite}
+  .float-chip .k{display:block;font-family:var(--mono);font-size:10.5px;color:var(--green)}
+  .float-chip b{display:block;font-size:13px;margin-top:2px}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+  @media(max-width:860px){.hero-card .bg{inset:0}.brief{margin:0 20px}.float-chip{right:12px}}
+  @media(max-width:420px){.brief-gate svg{display:none}.float-chip{display:none}.hero-card{padding-bottom:34px}}
 
   /* PROBLEM */
   .problem{background:var(--ink);color:var(--paper)}
@@ -149,10 +172,14 @@
   @media(max-width:880px){.step .arrow{display:none}}
   .wf-note{display:flex;gap:14px;align-items:flex-start;margin-top:18px;background:var(--soft);border-radius:14px;padding:16px 18px;font-size:14.5px;color:var(--ink);line-height:1.5}
   .wf-note svg{flex:none;margin-top:2px}
-  .alts{margin-top:28px}
-  .alts .k{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
-  .alts ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-  .alts li{font-size:13.5px;font-weight:600;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+  .alts{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+  .alts-head{display:flex;justify-content:space-between;align-items:center;gap:14px 24px;flex-wrap:wrap}
+  .alts-head b{font-size:17px;font-weight:700}
+  .alts-head p{font-size:14.5px;color:var(--muted);margin-top:3px;max-width:58ch;line-height:1.5}
+  .alts-link{font-size:15px;font-weight:700;color:var(--green);white-space:nowrap;border-bottom:1.5px solid rgba(22,163,74,.35);transition:.2s}
+  .alts-link:hover{border-color:var(--green)}
+  .alts ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .alts li{font-size:13.5px;font-weight:600;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
   .alts li.prod{border-color:rgba(22,163,74,.35);background:rgba(62,222,111,.08)}
 
   /* SCOPE */
@@ -294,27 +321,32 @@
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow reveal">// AI Operating Rhythm Advisory</span>
-      <h1 class="reveal">Already running on EOS? Put AI inside your <span class="mint">operating rhythm.</span></h1>
-      <p class="lead reveal">I help your team incorporate AI into the way it already runs, starting with one useful workflow and building from there.</p>
+      <h1 class="reveal">Put AI inside the rhythm your team <span class="mint">already runs on.</span></h1>
+      <p class="lead reveal">Weekly meetings, a scorecard, quarterly priorities. I help your team build an AI chief of staff into the rhythm you already have, starting with one useful workflow.</p>
       <div class="price-pill reveal">
         <span class="amt">$5,000<small> / month</small></span>
         <span class="sep"></span>
         <span class="st">Starts with a paid<br>30-day engagement</span>
       </div>
+      <div class="fw reveal"><span>Works with</span><b>EOS</b><i>Scaling Up</i><i>Shape Up</i><i>Agile</i></div>
       <div class="hero-cta reveal">
         <a href="#apply" class="btn btn-mint">Apply for Advisory</a>
         <a href="#scope" class="btn btn-ghost">See what's included</a>
       </div>
     </div>
-    <div class="shot reveal">
-      <div class="shot-frame">
-        <img class="shot-photo" src="assets/brandon-headshot.png" alt="Brandon Poplstein" />
+    <div class="hero-card reveal" aria-hidden="true">
+      <div class="bg"></div>
+      <div class="brief">
+        <div class="brief-top"><span class="k"><i></i>8:00 AM &middot; MORNING BRIEF</span><span class="d">MON</span></div>
+        <div class="brief-body">
+          <h3>Monday, before the weekly meeting</h3>
+          <div class="bsec"><div class="lbl">TOP 3 TODAY</div><ul><li>Prep the scorecard review for the weekly meeting</li><li>Unblock the owner on the onboarding priority</li><li>Close two open issues before the meeting</li></ul></div>
+          <div class="bsec"><div class="lbl">RHYTHM CHECK</div><ul><li class="g"><b>Scorecard</b> &middot; 10 of 12 measurables on track</li><li class="y"><b>Quarterly priorities</b> &middot; 1 at risk</li><li class="r"><b>Onboarding priority</b> &middot; owner blocked</li></ul></div>
+          <div class="bsec"><div class="lbl">READY FOR THE MEETING</div><ul><li>3 issues drafted from last week's notes</li></ul></div>
+        </div>
+        <div class="brief-gate"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3EDE6F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Drafts only. You approve what changes.<span class="ap">Approve</span></div>
       </div>
-      <div class="brief-chip" aria-hidden="true">
-        <span class="k">8:00 AM &middot; MORNING BRIEF</span>
-        <b>Top 3 today</b>
-        <ul><li>Prep the scorecard review</li><li>Unblock the pilot owner</li><li>Close two open issues</li></ul>
-      </div>
+      <div class="float-chip"><span class="k">5:00 PM</span><b>Debrief ready &middot; 4 to-dos filed</b></div>
     </div>
   </div>
 </section>
@@ -337,8 +369,8 @@
     <div class="fit">
       <div class="fit-card primary reveal">
         <span class="k">best fit</span>
-        <h3>Growing companies running on EOS</h3>
-        <p>A founder or operational leader with fragmented information, repetitive coordination work, and an internal owner who can put changes into practice.</p>
+        <h3>Growing companies with a weekly operating rhythm</h3>
+        <p>A founder or operational leader running EOS, Scaling Up, Shape Up, or Agile, with fragmented information, repetitive coordination work, and an internal owner who can put changes into practice.</p>
       </div>
       <div class="fit-card reveal">
         <span class="k">also a fit</span>
@@ -394,7 +426,7 @@
     </div>
     <div class="wf-note reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span><b>AI drafts and summarizes. Your people decide.</b> Designated owners review important outputs and keep ownership of every decision. Nothing changes a shared system without approval.</span></div>
     <div class="alts reveal">
-      <span class="k">Other starting points</span>
+      <div class="alts-head"><div><b>Have a different workflow in mind?</b><p>The chief of staff is where most teams start, but the same engagement works for other parts of your rhythm.</p></div><a href="#apply" class="alts-link" data-interest="A different AI workflow">Tell me what you want to build &rarr;</a></div>
       <ul><li>Meeting follow-through</li><li>Priority updates</li><li>Metrics commentary</li><li>Shared knowledge retrieval</li><li class="prod">Customer evidence synthesis (product teams)</li></ul>
     </div>
   </div>
@@ -423,7 +455,7 @@
           <div class="row"><div>Workflow instructions, knowledge structure, and an improvement backlog</div><div>No custom software development or company-wide implementation</div></div>
           <div class="row"><div>A baseline and an agreed success measure</div><div>No guaranteed savings, headcount reductions, or business results</div></div>
         </div>
-        <div class="gates reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Independent practice supporting companies that run on EOS. Not affiliated with or certified by EOS Worldwide.</span></div>
+        <div class="gates reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Works with EOS, Scaling Up, Shape Up, and Agile. Independent practice, not affiliated with or certified by EOS Worldwide.</span></div>
       </div>
     </div>
   </div>
@@ -473,13 +505,15 @@
       <!-- TODO: set APPLY_ENDPOINT in the script below (e.g. a Tally or Formspree endpoint). While empty, submissions open a prefilled email so no application is lost. -->
       <form id="applyForm" novalidate>
         <div class="f-grid">
+          <div class="field full"><label for="a-interest">What are you interested in?</label>
+            <select id="a-interest" name="interest" required><option value="">Select</option><option>AI chief of staff</option><option>A different AI workflow</option><option>Not sure yet</option></select></div>
           <div class="field"><label for="a-name">Name</label><input id="a-name" name="name" autocomplete="name" required></div>
           <div class="field"><label for="a-email">Work email</label><input id="a-email" name="email" type="email" autocomplete="email" required></div>
           <div class="field"><label for="a-role">Your role</label><input id="a-role" name="role" placeholder="Founder, COO, Integrator..." required></div>
           <div class="field"><label for="a-size">Company size</label>
             <select id="a-size" name="company_size" required><option value="">Select</option><option>1 to 10 people</option><option>11 to 50 people</option><option>51 to 200 people</option><option>201+ people</option></select></div>
           <div class="field"><label for="a-fw">Operating framework</label>
-            <select id="a-fw" name="framework" required><option value="">Select</option><option>EOS</option><option>Scaling Up</option><option>OKRs</option><option>Our own system</option><option>None yet</option></select></div>
+            <select id="a-fw" name="framework" required><option value="">Select</option><option>EOS</option><option>Scaling Up</option><option>OKRs</option><option>Shape Up</option><option>Agile</option><option>Our own system</option><option>None yet</option></select></div>
           <div class="field"><label for="a-budget">Budget</label>
             <select id="a-budget" name="budget" required><option value="">Select</option><option>$5,000/month works</option><option>Need to discuss</option><option>Not in budget yet</option></select></div>
           <div class="field full"><label for="a-problem">The recurring problem <span>(what eats your team's time every week?)</span></label><textarea id="a-problem" name="problem" required></textarea></div>
@@ -505,7 +539,8 @@
   <div class="wrap">
     <div style="text-align:center"><span class="eyebrow reveal">// questions</span><h2 class="reveal" style="margin-top:8px">Before you apply</h2></div>
     <div class="faq reveal">
-      <details><summary>Do I need to be running on EOS?</summary><p>No. EOS teams are the best fit because the routine maps cleanly onto a weekly meeting, quarterly priorities, and a scorecard. Small software teams with the same coordination problem are a good fit too.</p></details>
+      <details><summary>Do I need to be running on EOS?</summary><p>No. Any team with a regular planning cadence, a set of priorities, and a scorecard or key metrics is a fit, whether that's EOS, Scaling Up, Shape Up, or Agile. Small software teams with the same coordination problem are a good fit too.</p></details>
+      <details><summary>Can we start with something other than the chief of staff?</summary><p>Yes. It's the default because it pays off fastest, but we can start with meeting follow-through, metrics commentary, shared knowledge, or another recurring workflow. Same scope, same price. For something bigger, like a company-wide rollout, <a href="mailto:brandon@brandonpoplstein.com?subject=AI%20engagement" style="color:var(--green);font-weight:600">email me</a> and we'll talk it through.</p></details>
       <details><summary>Will you build it for us?</summary><p>We build the first version together in our working sessions, and your internal owner runs it. This is guided implementation, not custom software development or a done-for-you rollout.</p></details>
       <details><summary>What tools does it work with?</summary><p>The tools your team already runs on: your calendar, email, team chat, meeting notes, and project board. We connect them in stages, starting with what the morning brief needs, so each piece is useful before the next one goes in.</p></details>
       <details><summary>What happens after 30 days?</summary><p>At the month-end review we compare results with the baseline. If there's a valuable next objective, we continue monthly. If not, we conclude and you keep everything we built.</p></details>
@@ -579,6 +614,10 @@ document.querySelectorAll('.reveal,#daysRail').forEach(function(el,i){if(el.clas
   var APPLY_ENDPOINT='';
   var f=document.getElementById('applyForm'); if(!f)return;
   var ok=document.querySelector('.apply-ok'),msg=document.getElementById('applyMsg');
+  var sel=document.getElementById('a-interest');
+  function pre(v){if(sel){sel.value=v;sel.closest('.field').classList.remove('err');}}
+  if(/[?&]interest=other/.test(location.search))pre('A different AI workflow');
+  document.querySelectorAll('[data-interest]').forEach(function(a){a.addEventListener('click',function(){pre(a.getAttribute('data-interest'));});});
   f.addEventListener('submit',function(e){
     e.preventDefault();
     var bad=null;
@@ -592,7 +631,7 @@ document.querySelectorAll('.reveal,#daysRail').forEach(function(el,i){if(el.clas
     if(APPLY_ENDPOINT){
       fetch(APPLY_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)}).then(done).catch(done);
     } else {
-      var lines=['Name: '+data.name,'Email: '+data.email,'Role: '+data.role,'Company size: '+data.company_size,'Operating framework: '+data.framework,'Budget: '+data.budget,'Recurring problem: '+data.problem,'Current tools: '+data.tools,'Implementation owner: '+data.owner];
+      var lines=['Interested in: '+data.interest,'Name: '+data.name,'Email: '+data.email,'Role: '+data.role,'Company size: '+data.company_size,'Operating framework: '+data.framework,'Budget: '+data.budget,'Recurring problem: '+data.problem,'Current tools: '+data.tools,'Implementation owner: '+data.owner];
       msg.textContent='One more step: your email app just opened with your application filled in. Hit send and I\'ll review it within two business days.';
       location.href='mailto:brandon@brandonpoplstein.com?subject='+encodeURIComponent('Advisory application: '+data.name)+'&body='+encodeURIComponent(lines.join('\n'));
       done();
