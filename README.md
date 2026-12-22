@@ -4,10 +4,11 @@ Personal site for **Brandon Poplstein** — AI product leader, co-founder of Sal
 
 ## Pages
 
-- `index.html` — **About / Home**
-- `salesai.html` — **SalesAi** landing page
-- `consulting.html` — **AI Consulting** (implement AI into product, ops & CX)
-- `blog.html` — **Blog** (coming soon)
+- `index.html` — **Home**
+- `consulting.html` — **Work with me** (Consulting and Advisory)
+- `webinar.html` — **Webinar**
+- `newsletter.html` — **The Output** newsletter
+- `blog.html` — redirects to `/newsletter`
 - `assets/` — images (headshot)
 
 ## Tech
